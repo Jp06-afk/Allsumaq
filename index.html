@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allsumaq | Alimentación cerca de ti</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <header class="encabezado">
+        <img class="logo" src="logo/allsumaq-horizontal.png" alt="logo" width="200">
+        <nav class="hotbar">
+            <a href=#inicio class="activo" onclick="mostrarVista('inicio'); return false;">Inicio</a>
+            <a href=#mapa onclick="mostrarVista('mapa'); return false;">Mapa</a>
+            <a href="#recetas" onclick="mostrarVista('recetas'); return false;">Recetas</a>
+            <a href=#registrar onclick="mostrarVista('registrar'); return false;">Registrar</a>
+            <a href=#progreso onclick="mostrarVista('progreso'); return false;">Progreso</a>
+            <a href=#perfil onclick="mostrarVista('perfil'); return false;">Perfil</a>
+        </nav>
+        <div class="acciones-header">
+            <button type="button" aria-label="Perfil">
+                <img src="img/perfil.webp" alt="accion-perfil">
+            </button>
+        </div>
+    </header>
+    <hr>
+    <main>
+        <div id="pagina-principal">
+            <section id="inicio">
+                <div class="hero">
+                    <div class="hero-contenido">
+                        <p class="lema">
+                            ALIMENTACIÓN INTELIGENTE<br>
+                            PARA TU DÍA A DÍA
+                        </p>
+                        <h1>
+                            Come mejor hoy,<br>
+                            <span>vive mejor siempre.</span>
+                        </h1>
+                        <p class="hero-descripcion">
+                            Encuentra opciones de comida rica en hierro,
+                            accesibles y cerca de ti. Mejora tu
+                            alimentación de forma simple y práctica.
+                        </p>
+                        
+                    </div>
+                    <div class="hero-imagen">
+                        <img src="img/portada-plato.png" alt="Plato de comida nutritiva">
+                    </div>
+                </div>
+                <div id="contenedores">
+                    <div class="tarjeta">
+                        <img class="banner-inicio" src="img/acceso-alimentos.png" alt="acceso-alimentos">
+                        <h2>Explora alimentos</h2>
+                        <p>Busca por precio, distancia y aporte de hierro</p>
+                        <button type="button" class="flecha-inicio" onclick="mostrarVista('mapa')"
+                            aria-label="Explorar alimentos">
+                            <img src="img/arrow-right.png" alt="">
+                        </button>
+                    </div>
+                    <div class="tarjeta">
+                        <img class="banner-inicio" src="img/acceso-recetas.png" alt="acceso-recetas">
+                        <h2>Recetas Saludables</h2>
+                        <p>Prepara comidas ricas y nutritivas</p>
+                        <button type="button" class="flecha-inicio"
+                            onclick="mostrarVista('recetas')"
+                            aria-label="Explorar recetas saludables">
+                            <img src="img/arrow-right.png" alt="">
+                        </button>
+                    </div>
+                    <div class="tarjeta">
+                        <img class="banner-inicio" src="img/acceso-progreso.png" alt="acceso-progreso">
+                        <h2>Tu Progreso</h2>
+                        <p>Consulta tus registros y metas personales</p>
+                        <button type="button" class="flecha-inicio" onclick="mostrarVista('progreso')"
+                            aria-label="Ver progreso">
+                            <img src="img/arrow-right.png" alt="">
+                        </button>
+                    </div>
+                </div>
+                <div class="funcionamiento">
+                    <div class="introduccion-pasos">
+                        <p class="pasos-etiqueta">PASO A PASO</p>
+                        <h2>¿Cómo funciona Allsumaq?</h2>
+                        <p>
+                            Te ayudamos a tomar mejores decisiones
+                            de alimentación en simples pasos.
+                        </p>
+                    </div>
+                    <div id="Paso-a-paso">
+                        <div class="paso">
+                            <img src="img/paso-explora.webp" alt="paso-explora">
+                            <h3>Explora</h3>
+                            <p>Busca alimentos y lugares cercanas</p>
+                        </div>
+                        <div class="paso">
+                            <img src="img/paso-conoce.webp" alt="paso-conoce">
+                            <h3>Conoce</h3>
+                            <p>Revisa su informacion nutricional y precios</p>
+                        </div>
+                        <div class="paso">
+                            <img src="img/paso-elige.webp" alt="paso-elige">
+                            <h3>Elige</h3>
+                            <p>Comparte y encuentra la mejor opcion para ti</p>
+                        </div>
+                        <div class="paso">
+                            <img src="img/paso-registra.webp" alt="paso-registra">
+                            <h3>Registra</h3>
+                            <p>Lleva un control de tu alimentacion</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <br>
+            <section id="mapa">
+                <div class="hero">
+                    <div class="hero-contenido">
+                        <p class="lema">
+                            DESCUBRE OPCIONES CERCA DE TI
+                        </p>
+                        <h1>
+                            Buena comida,<br>
+                            <span>más cerca de ti.</span>
+                        </h1>
+                        <p class="hero-descripcion">
+                            Explora restaurantes, mercados y puestos con opciones
+                            ricas en hierro en tu zona. Encuentra una opción para tu día a día.
+                        </p>
+                    </div>
+                    <div class="hero-imagen">
+                        <img src="img/portada-plato.png" alt="Plato de comida nutritiva">
+                    </div>
+                </div>
+                <div class="mapa-explorador">
+                    <form class="buscador" id="filtros-mapa" role="search" aria-label="Filtrar establecimientos">
+                        <div class="filtro">
+                            <label for="distrito">Distrito</label>
+                            <select id="distrito" name="distrito"><option value="">Todos los distritos</option></select>
+                        </div>
+                        <div class="filtro">
+                            <label for="presupuesto">Precio máximo</label>
+                            <select id="presupuesto" name="presupuesto">
+                                <option value="">Cualquier precio</option>
+                                <option value="10">Hasta S/ 10</option>
+                                <option value="15">Hasta S/ 15</option>
+                                <option value="20">Hasta S/ 20</option>
+                            </select>
+                        </div>
+                        <div class="filtro">
+                            <label for="distancia">Distancia</label>
+                            <select id="distancia" name="distancia">
+                                <option value="1">Hasta 1 km</option>
+                                <option value="3">Hasta 3 km</option>
+                                <option value="5">Hasta 5 km</option>
+                                <option value="10">Hasta 10 km</option>
+                                <option value="" selected>Cualquier distancia</option>
+                            </select>
+                        </div>
+                        <button type="reset" class="mapa-limpiar mapa-limpiar-filtros">Limpiar filtros</button>
+                    </form>
+                    <div class="mapa-contexto">
+                        <p id="punto-referencia">Punto de referencia: Lince, Lima.</p>
+                    </div>
+                    <div class="mapa-paneles">
+                        <section class="mapa-panel" aria-label="Mapa de establecimientos">
+                            <div id="mapa-interactivo" aria-label="Mapa interactivo de opciones cercanas"
+                                aria-describedby="mapa-ayuda"></div>
+                            <button type="button" id="mi-ubicacion" class="mapa-ubicacion">
+                                <span aria-hidden="true">◎</span> Mi ubicación
+                            </button>
+                            <p id="estado-mapa" class="mapa-aviso" role="status" hidden></p>
+                        </section>
+                        <section class="mapa-resultados" aria-labelledby="titulo-cercanos">
+                            <div class="mapa-resultados-cabecera">
+                                <div class="mapa-resultados-resumen">
+                                    <h2 id="titulo-cercanos">Opciones cercanas</h2>
+                                    <span id="cantidad-resultados" role="status" aria-live="polite"></span>
+                                </div>
+                                <div class="mapa-orden">
+                                    <label for="orden">Ordenar por</label>
+                                    <select id="orden" name="orden" form="filtros-mapa">
+                                        <option value="distancia">Más cercanos</option>
+                                        <option value="precio">Menor precio</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div id="lista-establecimientos" class="mapa-lista"></div>
+                            <div id="mapa-sin-resultados" class="mapa-vacio" hidden>
+                                <img src="img/busqueda.webp" alt="" width="48" height="48">
+                                <h3>No encontramos opciones</h3>
+                                <p>Prueba otro distrito, aumenta el precio máximo o amplía la distancia.</p>
+                                <button type="button" id="restablecer-mapa" class="mapa-limpiar">Limpiar filtros</button>
+                            </div>
+                        </section>
+                    </div>
+                    <p id="mapa-ayuda" class="mapa-ayuda">Filtra por distrito sin cambiar tu punto de referencia.
+                        Para elegir otro punto, usa “Mi ubicación” o haz clic en el mapa.
+                        Las distancias son aproximadas, en línea recta. Los locales y precios de ejemplo deben verificarse.</p>
+                    <noscript><p>Activa JavaScript para usar el mapa y buscar establecimientos.</p></noscript>
+                </div>
+            </section>
+        </div>
+        
+        <section id="detalle-establecimiento" class="vista" aria-labelledby="detalle-nombre">
+            <div class="detalle-contenedor">
+                <div class="detalle-hero">
+                    <div class="detalle-presentacion">
+                        <p class="detalle-lema">ESTABLECIMIENTO CERCANO</p>
+                        <h1 id="detalle-nombre" tabindex="-1"></h1>
+                        <p id="detalle-zona" class="detalle-zona"></p>
+                        <p class="detalle-introduccion">
+                            Conoce el lugar, revisa su plato de referencia
+                            y encuentra una opción para tu día a día.
+                        </p>
+                        <div class="detalle-registro-acciones"></div>
+                        <div class="detalle-nota">
+                            <span class="detalle-nota-icono">ⓘ</span>
+                            <p>
+                                Precio y disponibilidad referenciales.
+                                Confirma los datos directamente en el establecimiento.
+                            </p>
+                        </div>
+                    </div>
+                    <figure class="detalle-hero-imagen">
+                        <div class="detalle-franja-local"
+                            id="detalle-franja-local"
+                            hidden>
+                            <img id="detalle-imagen-local"
+                                src=""
+                                alt="">
+                        </div>
+                        <img id="detalle-imagen"
+                            class="detalle-plato-principal"
+                            src="img/portada-plato.png"
+                            alt="Plato de referencia">
+                    </figure>
+                </div>
+                <article class="detalle-panel">
+                    <div class="detalle-panel-cabecera">
+                        <h2>Información del establecimiento</h2>
+                        <span class="detalle-etiqueta">
+                            Consulta los datos del local
+                        </span>
+                    </div>
+                    <div class="detalle-datos">
+                        <div class="detalle-dato">
+                            <span class="detalle-icono">
+                                <img src="img/detalles-distrito.png" alt="">
+                            </span>
+                            <div>
+                                <p>Distrito</p>
+                                <h3 id="detalle-distrito"></h3>
+                            </div>
+                        </div>
+                        <div class="detalle-dato">
+                            <span class="detalle-icono">
+                                <img src="img/detalles-moneda.png" alt="">
+                            </span>
+                            <div>
+                                <p>Precio referencial por plato</p>
+                                <h3 id="detalle-precio"></h3>
+                            </div>
+                        </div>
+                        <div class="detalle-dato">
+                            <span class="detalle-icono">
+                                <img src="img/detalles-local.png">
+                            </span>
+                            <div>
+                                <p>Dirección</p>
+                                <h3 id="detalle-direccion"></h3>
+                            </div>
+                        </div>
+                        <div class="detalle-dato">
+                            <span class="detalle-icono">
+                                <img src="img/detalles-horario.png">
+                            </span>
+                            <div>
+                                <p>Horario</p>
+                                <h3 id="detalle-horario"></h3>
+                            </div>
+                        </div>
+                        <div class="detalle-dato">
+                            <span class="detalle-icono">
+                                <img src="img/detalles-distancia.png" alt="">
+                            </span>
+                            <div>
+                                <p>Distancia desde tu punto</p>
+                                <h3 id="detalle-distancia"></h3>
+                            </div>
+                        </div>
+                        <div class="detalle-dato">
+                            <span class="detalle-icono">
+                                <img src="img/detalle-platillo.png">
+                            </span>
+                            <div>
+                                <p>Tipo de establecimiento</p>
+                                <h3 id="detalle-tipo"></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detalle-informacion">
+                        <section class="detalle-bloque detalle-bloque-verde">
+                            <div class="detalle-bloque-titulo">
+                                <span class="detalle-iconos">
+                                    <img src="img/icono-establecimiento.png" alt="">
+                                </span>
+                                <h3>Sobre el establecimiento</h3>
+                            </div>
+                            <p id="detalle-descripcion"></p>
+                        </section>
+                        <section class="detalle-bloque detalle-bloque-durazno">
+                            <div class="detalle-bloque-titulo">
+                                <span class="detalle-iconos">
+                                    <img src="img/icono-platillo.png" alt="">
+                                </span>
+                                <div>
+                                    <h3 id="detalle-plato"></h3>
+                                </div>
+                            </div>
+                            <p id="detalle-ingredientes"></p>
+                            <p id="detalle-plato-descripcion"></p>
+                        </section>
+                    </div>
+                    <div class="detalle-acciones">
+                        <button type="button"
+                                id="detalle-ver-mapa"
+                                class="detalle-boton-principal">
+                            Ver en mapa
+                        </button>
+                        <button type="button"
+                                id="detalle-guardar"
+                                class="detalle-boton-secundario"
+                                aria-pressed="false">
+                            <img id="detalle-guardar-icono"
+                                src="img/heart.png"
+                                alt="">
+                            <span id="detalle-guardar-texto">Guardar</span>
+                        </button>
+                        <span class="detalle-guardado-ayuda">
+                            Tus guardados se conservan en este navegador.
+                        </span>
+                    </div>
+                    <div class="detalle-pie">
+                        <p id="detalle-estado"
+                        class="detalle-estado"
+                        role="status"
+                        aria-live="polite"></p>
+                        <button type="button"
+                                id="detalle-volver"
+                                class="detalle-volver boton-volver">
+                            Volver a resultados
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+<!-- SECCIÓN RECETAS -->
+        <section id="recetas" class="vista recetas-vista">
+            <div class="recetas-contenedor">
+                <button type="button" data-volver="recetas" class="ficha-receta-volver boton-volver">Regresar</button>
+                <!-- PORTADA -->
+                <div class="recetas-hero">
+                    <div class="recetas-hero-texto">
+                        <p class="recetas-lema">
+                            RECETAS PRÁCTICAS Y SALUDABLES
+                        </p>
+                        <h1>
+                            Prepara recetas ricas<br>
+                            <span>en hierro para tu día.</span>
+                        </h1>
+                        <p class="recetas-descripcion">
+                            Descubre recetas nutritivas, económicas
+                            y fáciles de preparar, ideales para
+                            tu vida estudiantil.
+                        </p>
+                        <div class="recetas-hero-botones">
+                            <button type="button"
+                                    id="recetas-destacada"
+                                    class="recetas-boton-principal">
+                                Ver receta destacada
+                            </button>
+                            <button type="button"
+                                    id="recetas-explorar"
+                                    class="recetas-boton-secundario">
+                                Explorar recetas
+                            </button>
+                        </div>
+                    </div>
+                    <div class="recetas-hero-imagen">
+                        <img src="img/portada-plato.png"
+                            alt="Plato saludable">
+                        <p>
+                            Comida real,<br>
+                            más energía<br>
+                            para tus ideas.
+                        </p>
+                    </div>
+                </div>
+                <!-- BUSCADOR Y FILTROS -->
+                <form id="recetas-filtros" class="recetas-filtros" role="search" aria-label="Buscar y filtrar recetas">
+                    <input type="search"
+                        id="recetas-buscar"
+                        maxlength="100"
+                        placeholder="¿Qué receta buscas?"
+                        aria-label="Buscar recetas" class="recetas-busqueda">
+                    <select id="recetas-tiempo" aria-label="Filtrar por tiempo">
+                        <option value="">Tiempo: Todos</option>
+                        <option value="10">Hasta 10 min</option>
+                        <option value="15">Hasta 15 min</option>
+                        <option value="20">Hasta 20 min</option>
+                        <option value="30">Hasta 30 min</option>
+                        <option value="40">Hasta 40 min</option>
+                    </select>
+                    <select id="recetas-costo" aria-label="Filtrar por costo total de preparación">
+                        <option value="">Costo total: Todos</option>
+                        <option value="10">Hasta S/ 10</option>
+                        <option value="15">Hasta S/ 15</option>
+                        <option value="20">Hasta S/ 20</option>
+                    </select>
+                    <select id="recetas-tipo" aria-label="Filtrar por tipo">
+                        <option value="">Tipo de receta: Todos</option>
+                        <option value="Tradicional">Tradicional</option>
+                        <option value="Saludable">Saludable</option>
+                        <option value="Vegetariana">Vegetariana</option>
+                    </select>
+                    <select id="recetas-hierro" aria-label="Filtrar por origen de la fuente de hierro">
+                        <option value="">Fuente de hierro: Todos</option>
+                        <option value="vegetal">Vegetal</option>
+                        <option value="animal">Animal</option>
+                    </select>
+                    <div class="recetas-filtros-acciones">
+                        <div class="recetas-orden-control">
+                            <label for="recetas-orden">Ordenar por</label>
+                            <select id="recetas-orden">
+                                <option value="relevancia">Más relevantes</option>
+                                <option value="tiempo">Menor tiempo</option>
+                                <option value="costo">Menor costo</option>
+                            </select>
+                        </div>
+                        <button type="reset" id="recetas-limpiar" class="recetas-limpiar">Limpiar filtros</button>
+                    </div>
+                </form>
+                <!-- RESULTADOS -->
+                <div class="recetas-encabezado">
+                    <h2>
+                        Recetas encontradas
+                        (<span id="recetas-cantidad">8</span>)
+                    </h2>
+                    <p>Platos nutritivos, económicos y fáciles de preparar.</p>
+                </div>
+                <div id="recetas-lista" class="recetas-grid">
+                    <article class="receta-card destacada" data-receta-id="solterito-arequipeno">
+                        <img class="receta-imagen" src="platos/receta-fondo-1.png" alt="Solterito arequipeño" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Solterito arequipeño</h3>
+                            <div class="receta-etiquetas">
+                                <span>Vegetal</span>
+                                <span>Vegetariana</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 35 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 9 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Ensalada tradicional de Arequipa con habas, choclo y queso fresco.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Solterito arequipeño">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="receta-card" data-receta-id="choritos-chalaca">
+                        <img class="receta-imagen" src="platos/receta-fondo-2.png" alt="Choritos a la chalaca" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Choritos a la chalaca</h3>
+                            <div class="receta-etiquetas">
+                                <span>Animal</span>
+                                <span>Saludable</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 30 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 12 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Entrada marina del Callao con choros cocidos y salsa criolla fresca.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Choritos a la chalaca">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="receta-card" data-receta-id="chaufa-pollo">
+                        <img class="receta-imagen" src="platos/receta-fondo-3.webp" alt="Arroz chaufa de pollo" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Arroz chaufa de pollo</h3>
+                            <div class="receta-etiquetas">
+                                <span>Animal</span>
+                                <span>Tradicional</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 30 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 10 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Clásico de la cocina chifa peruana con pollo, arroz y huevo.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Arroz chaufa de pollo">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="receta-card" data-receta-id="sudado-pescado">
+                        <img class="receta-imagen" src="platos/receta-fondo-4.webp" alt="Sudado de pescado" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Sudado de pescado</h3>
+                            <div class="receta-etiquetas">
+                                <span>Animal</span>
+                                <span>Tradicional</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 30 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 14 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Preparación costera de pescado cocido en sus jugos con verduras.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Sudado de pescado">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="receta-card" data-receta-id="causa-atun">
+                        <img class="receta-imagen" src="platos/receta-fondo-5.png" alt="Causa limeña de atún" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Causa limeña de atún</h3>
+                            <div class="receta-etiquetas">
+                                <span>Animal</span>
+                                <span>Tradicional</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 40 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 11 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Entrada limeña de papa amarilla rellena de atún y palta.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Causa limeña de atún">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="receta-card" data-receta-id="ensalada-pallares">
+                        <img class="receta-imagen" src="platos/receta-fondo-6.png" alt="Ensalada de pallares" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Ensalada de pallares</h3>
+                            <div class="receta-etiquetas">
+                                <span>Vegetal</span>
+                                <span>Vegetariana</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 30 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 8 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Ensalada peruana de legumbres con vegetales y aliño cítrico.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Ensalada de pallares">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="receta-card" data-receta-id="tortilla-espinaca">
+                        <img class="receta-imagen" src="platos/receta-fondo-7.png" alt="Tortilla de espinaca" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Tortilla de espinaca</h3>
+                            <div class="receta-etiquetas">
+                                <span>Vegetal</span>
+                                <span>Vegetariana</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 20 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 6 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Desayuno o cena sencilla con espinaca, huevo y queso.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Tortilla de espinaca">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="receta-card" data-receta-id="ceviche-champinones">
+                        <img class="receta-imagen" src="platos/receta-fondo-8.png" alt="Ceviche de champiñones" loading="lazy">
+                        <button type="button" class="receta-favorito" aria-label="A&#241;adir a favoritos" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>
+                            </svg>
+                        </button>
+                        <div class="receta-contenido">
+                            <h3>Ceviche de champiñones</h3>
+                            <div class="receta-etiquetas">
+                                <span>Vegetal</span>
+                                <span>Vegetariana</span>
+                            </div>
+                            <div class="receta-metadata">
+                                <span><img class="receta-icono" src="img/reloj.png" alt=""> 22 min</span>
+                                <span><img class="receta-icono" src="img/pilar.png" alt=""> Hasta S/ 10 total</span>
+                            </div>
+                            <div class="receta-pie">
+                                <p>Versión vegetariana del ceviche peruano con champiñones y limón.</p>
+                                <button type="button" class="receta-ver" aria-label="Ver receta Ceviche de champiñones">
+                                    <img src="img/arrow-right.png" alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <p id="recetas-vacio" class="recetas-vacio" hidden>
+                    No encontramos recetas con esos filtros.
+                    Prueba otras opciones.
+                </p>
+                <!-- FRANJA INFERIOR -->
+                <div class="recetas-beneficios">
+                    <div class="recetas-beneficio">
+                        <span class="recetas-beneficio-icono">💡</span>
+                        <div>
+                            <h3>¿Cómo te ayudamos?</h3>
+                            <p>
+                                Te ofrecemos recetas sencillas,
+                                nutritivas y al alcance de tu bolsillo.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="recetas-beneficio">
+                        <span class="recetas-beneficio-icono">🌿</span>
+                        <div>
+                            <h3>Ricas en hierro</h3>
+                            <p>Recetas con fuentes de hierro.</p>
+                        </div>
+                    </div>
+                    <div class="recetas-beneficio">
+                        <span class="recetas-beneficio-icono">🪙</span>
+                        <div>
+                            <h3>Económicas</h3>
+                            <p>Con ingredientes accesibles.</p>
+                        </div>
+                    </div>
+                    <div class="recetas-beneficio">
+                        <span class="recetas-beneficio-icono">◷</span>
+                        <div>
+                            <h3>Fáciles y rápidas</h3>
+                            <p>Para tu rutina estudiantil.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- DETALLE COMPLETO DE UNA RECETA -->
+        <section id="detalle-receta" class="vista">
+            <div class="ficha-receta-contenedor">
+                <button type="button" id="ficha-receta-volver"
+                        class="ficha-receta-volver boton-volver">
+                    Volver a recetas
+                </button>
+                <!-- PORTADA -->
+                <div class="ficha-receta-hero">
+                    <div class="ficha-receta-presentacion">
+                        <p class="ficha-receta-lema">
+                            RECETA SALUDABLE
+                        </p>
+                        <h1 id="ficha-receta-nombre"></h1>
+                        <div class="ficha-receta-etiquetas">
+                            <span id="ficha-receta-hierro"></span>
+                            <span id="ficha-receta-tipo-info"></span>
+                        </div>
+                        <p id="ficha-receta-resumen"></p>
+                        <div class="ficha-receta-acciones">
+                            <button type="button" id="ficha-receta-registrar" class="mapa-ver">Registrar consumo</button>
+                            <button type="button" id="ficha-receta-guardar" class="mapa-ver" aria-pressed="false">
+                                <img id="ficha-receta-guardar-icono" src="img/heart.png" alt="">
+                                <span id="ficha-receta-guardar-texto">Guardar receta</span>
+                            </button>
+                            <button type="button" id="ficha-receta-acompanamientos" class="mapa-ver">Ver acompañamientos</button>
+                        </div>
+                    </div>
+                    <div class="ficha-receta-imagen">
+                        <img id="ficha-receta-foto"
+                            src="img/portada-plato.png"
+                            alt="Imagen de la receta">
+                    </div>
+                </div>
+                <!-- RESUMEN -->
+                <div class="ficha-receta-metricas">
+                    <div class="receta-metrica">
+                        <img src="img/reloj.png" alt="">
+                        <span class="receta-metrica-texto">
+                            <small>Tiempo</small>
+                            <strong id="ficha-receta-tiempo"></strong>
+                        </span>
+                    </div>
+                    <div class="receta-metrica receta-metrica-segunda">
+                        <img src="img/pilar.png" alt="">
+                        <span class="receta-metrica-texto">
+                            <small>Costo estimado por porción</small>
+                            <strong id="ficha-receta-costo"></strong>
+                        </span>
+                    </div>
+                    <div class="receta-metrica">
+                        <img src="img/icono-map.webp" alt="">
+                        <span class="receta-metrica-texto">
+                            <small>Porciones</small>
+                            <strong id="ficha-receta-porciones"></strong>
+                        </span>
+                    </div>
+                    <div class="receta-metrica receta-metrica-final">
+                        <img id="dificultad" src="img/dificultad.png" alt="">
+                        <span class="receta-metrica-texto">
+                            <small>Dificultad</small>
+                            <strong id="ficha-receta-dificultad"></strong>
+                        </span>
+                    </div>
+                </div>
+                <!-- TRES COLUMNAS PRINCIPALES -->
+                <div class="ficha-receta-columnas">
+                    <!-- INFORMACIÓN -->
+                    <article class="ficha-receta-panel ficha-info-panel">
+                        <div class="ficha-panel-titulo">
+                            <img src="img/info-receta.png" alt="">
+                            <h2>Información de la receta</h2>
+                        </div>
+                        <p id="ficha-receta-descripcion" class="ficha-info-descripcion receta-panel-parrafo"></p>
+                        <div class="ficha-info-datos">
+                            <div class="ficha-info-item">
+                                <span class="ficha-info-icono ficha-info-icono--aporte" aria-hidden="true">
+                                    <img src="img/aporte-nutricional.png" alt="">
+                                </span>
+                                <div class="receta-info-contenido">
+                                    <h4>Aporte nutricional</h4>
+                                    <p><span id="ficha-receta-nutricion"></span> <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">Consultar fuente general sobre hierro</a></p>
+                                </div>
+                            </div>
+                            <div class="ficha-info-item">
+                                <span class="ficha-info-icono ficha-info-icono--ideal" aria-hidden="true">
+                                    <img src="img/cantidad.png" alt="">
+                                </span>
+                                <div class="receta-info-contenido">
+                                    <h4>Ideal para</h4>
+                                    <p id="ficha-receta-ideal"></p>
+                                </div>
+                            </div>
+                            <div class="ficha-info-item">
+                                <span class="ficha-info-icono ficha-info-icono--tipo" aria-hidden="true">
+                                    <img src="img/tipo-receta.png" alt="">
+                                </span>
+                                <div class="receta-info-contenido">
+                                    <h4>Tipo de receta</h4>
+                                    <p id="ficha-receta-tipo"></p>
+                                </div>
+                            </div>
+                            <div class="ficha-info-item">
+                                <span class="ficha-info-icono ficha-info-icono--momento" aria-hidden="true">
+                                    <img src="img/reloj.png" alt="">
+                                </span>
+                                <div class="receta-info-contenido">
+                                    <h4>Momento recomendado</h4>
+                                    <p id="ficha-receta-momento"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="ficha-receta-nota receta-panel-parrafo">
+                            Información nutricional orientativa. El aporte depende de las cantidades y de la preparación.
+                        </p>
+                    </article>
+                    <!-- INGREDIENTES -->
+                    <article class="ficha-receta-panel ficha-ingredientes-panel">
+                        <div class="ficha-panel-titulo">
+                            <img src="img/ingrediente.png" alt="">
+                            <h2>Ingredientes principales</h2>
+                        </div>
+                        <ul id="ficha-receta-ingredientes" class="ficha-lista-ingredientes"></ul>
+                        <div id="ficha-galeria-ingredientes" class="ficha-galeria-ingredientes"></div>
+                    </article>
+                    <!-- PREPARACIÓN -->
+                    <article class="ficha-receta-panel receta-preparacion-panel">
+                        <span class="ficha-panel-titulo">
+                            <img src="img/preparacion.png" alt="">
+                            <h2>Preparación</h2>
+                        </span>
+                        <ol id="ficha-receta-pasos"></ol>
+                        <div class="ficha-receta-tips">
+                            <h3>Tips de cocinero</h3>
+                            <ul id="ficha-receta-consejos"></ul>
+                        </div>
+                    </article>
+                </div>
+                <!-- RECETAS RELACIONADAS -->
+                <section class="ficha-receta-relacionadas">
+                    <div class="ficha-receta-relacionadas-cabecera">
+                        <div>
+                            <h2>Recetas relacionadas</h2>
+                            <p>Descubre otras opciones para cocinar.</p>
+                        </div>
+                        <button type="button"
+                                id="ficha-receta-ver-todas">
+                            Ver todo
+                        </button>
+                    </div>
+                    <div id="ficha-receta-lista-relacionadas"
+                        class="ficha-receta-grid-relacionadas">
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Estructuras reutilizables del detalle de recetas. JavaScript solo completa los datos. -->
+        <dialog id="allsumaq-dialogo" class="recetas-dialogo" aria-labelledby="allsumaq-dialogo-titulo">
+            <button type="button" class="recetas-cerrar" aria-label="Cerrar ventana">×</button>
+            <h2 id="allsumaq-dialogo-titulo" tabindex="-1"></h2>
+            <div id="allsumaq-dialogo-cuerpo"></div>
+        </dialog>
+        <dialog id="confirmar-eliminar-registro" class="recetas-dialogo confirmacion-eliminar" aria-labelledby="confirmar-eliminar-titulo" aria-describedby="confirmar-eliminar-descripcion">
+            <h2 id="confirmar-eliminar-titulo">¿Eliminar este registro?</h2>
+            <p id="confirmar-eliminar-descripcion">¿Estás seguro de que quieres eliminar el consumo de <strong id="confirmar-eliminar-alimento"></strong>? Esta acción no se puede deshacer.</p>
+            <p id="confirmar-eliminar-error" role="status" aria-live="polite" hidden></p>
+            <div class="confirmacion-eliminar-acciones">
+                <button type="button" class="confirmacion-cancelar" data-cancelar-eliminacion autofocus>Cancelar</button>
+                <button type="button" id="confirmar-eliminar-boton" class="confirmacion-borrar">Eliminar registro</button>
+            </div>
+        </dialog>
+        <template id="receta-acompanamientos-template">
+            <div class="acompanamientos-contenido">
+                <p data-sin-sugerencias hidden>No existen sugerencias documentadas para esta selección.</p>
+                <div data-sugerencias>
+                    <p>Naranja, mandarina o kiwi aportan vitamina C, que puede favorecer la absorción de hierro no hemo. Elige una alternativa si te resulta conveniente.</p>
+                    <a class="acompanamientos-fuente" href="https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/" target="_blank" rel="noopener noreferrer">Fuente: NIH ODS – Vitamina C</a>
+                    <div class="acompanamientos-opciones" role="group" aria-label="Elegir un acompañamiento">
+                        <button type="button" class="mapa-ver" data-acompanamiento="Naranja">Añadir Naranja</button>
+                        <button type="button" class="mapa-ver" data-acompanamiento="Mandarina">Añadir Mandarina</button>
+                        <button type="button" class="mapa-ver" data-acompanamiento="Kiwi">Añadir Kiwi</button>
+                    </div>
+                </div>
+                <div class="acompanamientos-pie">
+                    <button type="button" class="ficha-receta-volver" data-omitir>Omitir</button>
+                </div>
+            </div>
+        </template>
+        <template id="receta-item-template">
+            <li></li>
+        </template>
+        <template id="receta-ingrediente-template">
+            <div class="ficha-ingrediente-item">
+                <img alt="" loading="lazy">
+                <span></span>
+            </div>
+        </template>
+        <template id="receta-relacionada-template">
+            <article class="ficha-relacionada-card">
+                <img class="ficha-relacionada-imagen" alt="" loading="lazy">
+                <button type="button" class="ficha-relacionada-favorito" aria-pressed="false" aria-label="Guardar favorito">
+                    <img src="img/heart.png" alt="">
+                </button>
+                <div class="ficha-relacionada-contenido">
+                    <h4></h4>
+                    <div class="ficha-relacionada-pie">
+                        <div class="ficha-relacionada-meta">
+                            <span><img src="img/reloj.png" alt=""> <span data-receta-tiempo></span></span>
+                            <span><img src="img/pilar.png" alt=""> <span data-receta-costo></span></span>
+                        </div>
+                        <button type="button" class="ficha-relacionada-ir" aria-label="Ver receta">
+                            <img src="img/arrow-right.png" alt="">
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </template>
+
+        <section id="registrar" class="vista registro-vista">
+            <div class="registro-contenedor">
+                <div class="registro-hero">
+                    <div class="registro-hero-texto">
+                        <p class="registro-lema">REGISTRO VOLUNTARIO</p>
+                        <h1>
+                            Lo que comes hoy,<br>
+                            <span>lo puedes recordar.</span>
+                        </h1>
+                        <p class="registro-descripcion">
+                            Lleva un registro sencillo de tus comidas y bebidas.
+                            Consulta tus hábitos sin cálculos médicos ni complicaciones.
+                        </p>
+                    </div>
+                    <div class="registro-hero-imagen">
+                        <img src="img/portada-plato.png" alt="Plato de comida nutritiva">
+                        <p class="registro-frase">
+                            Registra,<br>
+                            aprende,<br>
+                            avanza.
+                        </p>
+                    </div>
+                </div>
+                <div class="registro-paneles">
+                    <div class="registro-formulario">
+                        <div class="registro-encabezado">
+                            <div class="registro-titulo">
+                                <span class="registro-icono"> <img src="img/register-principal.png"
+                                        alt="icono-principal"> </span>
+                                <div>
+                                    <h2>Registrar nuevo consumo</h2>
+                                    <p>Registra un plato y, si deseas, una bebida o acompañamiento.</p>
+                                </div>
+                            </div>
+                            <span class="registro-etiqueta"> <img src="img/hojita.png" alt="icono-hoja"> Registro
+                                voluntario</span>
+                        </div>
+                        <form id="formulario-consumo">
+                            <div class="registro-columnas">
+                                <div class="registro-datos">
+                                    <h3>Información del consumo</h3>
+                                    <div class="registro-campos-dobles">
+                                        <div class="registro-campo">
+                                            <label for="fecha-consumo">Fecha *</label>
+                                            <input type="date" id="fecha-consumo" name="fecha" required>
+                                        </div>
+                                    </div>
+                                    <fieldset class="registro-grupo">
+                                        <legend>Tipo de consumo *</legend>
+                                        <div class="registro-opciones">
+                                            <label class="registro-opcion">
+                                                <input type="radio" name="tipo-consumo" value="desayuno">
+                                                <span> <img src="img/desayuno.png" alt="desayuno"> Desayuno</span>
+                                            </label>
+                                            <label class="registro-opcion">
+                                                <input type="radio" name="tipo-consumo" value="almuerzo" required>
+                                                <span> <img src="img/almuerzo.png" alt="almuerzo"> Almuerzo</span>
+                                            </label>
+                                            <label class="registro-opcion">
+                                                <input type="radio" name="tipo-consumo" value="cena">
+                                                <span> <img src="img/cena.png" alt="cena"> Cena</span>
+                                            </label>
+                                            <label class="registro-opcion">
+                                                <input type="radio" name="tipo-consumo" value="refrigerio">
+                                                <span> <img src="img/refrigerio.png" alt="refrigerio"> Refrigerio</span>
+                                            </label>
+                                        </div>
+                                    </fieldset>
+                                    <div class="registro-campo">
+                                        <label for="observaciones">
+                                            Observaciones (opcional)
+                                        </label>
+                                        <textarea id="observaciones" name="observaciones" rows="3" maxlength="300"
+                                            aria-describedby="observaciones-ayuda"
+                                            placeholder="Ej. Preparación casera, con ensalada..."></textarea>
+                                        <small id="observaciones-ayuda" class="registro-ayuda-v8">Solo letras, espacios, puntos y comas. Máximo 300 caracteres.</small>
+                                    </div>
+                                    <p class="registro-nota">
+                                        * Campos obligatorios. La información
+                                        se registra únicamente si completas
+                                        los datos requeridos.
+                                    </p>
+                                </div>
+                                <div class="registro-alimentos">
+                                    <h3>¿Qué plato consumiste? *</h3>
+                                    <div class="registro-campo">
+                                        <input type="search" id="buscar-consumo" name="buscar-consumo"
+                                            placeholder="Ej. Tortilla de espinaca">
+                                    </div>
+                                    <button type="submit" class="registro-guardar">
+                                        <img src="img/guardar.png" alt="icono-guardar">
+                                        &nbsp; Guardar registro &nbsp;
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <aside class="registro-informacion">
+                        <div class="registro-info-titulo">
+                            <img src="img/register-1.png" alt="register-1">
+                            <div>
+                                <h3>Registro sin complicaciones</h3>
+                                <p>Información clara y bajo tu control.</p>
+                            </div>
+                        </div>
+                        <div class="registro-beneficio">
+                            <img src="img/register-2.png" alt="register-2">
+                            <div>
+                                <h3>Registra lo que consumiste</h3>
+                                <p>Selecciona un alimento y la fecha correspondiente.</p>
+                            </div>
+                        </div>
+                        <div class="registro-beneficio">
+                            <img src="img/register-3.png" alt="register-3">
+                            <div>
+                                <h3>Consulta tu historial</h3>
+                                <p>Tus registros aparecerán en tu resumen personal.</p>
+                            </div>
+                        </div>
+                        <div class="registro-beneficio">
+                            <img src="img/register-4.png" alt="register-4">
+                            <div>
+                                <h3>Decisiones informadas</h3>
+                                <p>Registrar comidas no mide la absorción de hierro
+                                    ni diagnostica anemia.</p>
+                            </div>
+                        </div>
+                        <div class="registro-aviso">
+                            <h3>ⓘ &nbsp; Tu información es personal</h3>
+                            <p>
+                                Esta vista es demostrativa. La gestión de cuentas
+                                se definirá antes de la implementación.
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+                <div class="registro-resumen">
+                    <div class="resumen-tarjeta">
+                        <img src="img/registro-historial.png" alt="Historial">
+                        <h3>Historial de consumo</h3>
+                        <h2 id="total-registros">0</h2>
+                        <p>consumos registrados</p>
+                        <p id="mensaje-historial">
+                            Tu actividad aparecerá aquí
+                        </p>
+                    </div>
+                    <div class="resumen-tarjeta">
+                        <img src="img/almuerzo.png" alt="Consumo">
+                        <h3 id="titulo-registro">Primer registro</h3>
+                        <p id="estado-registro">
+                            Aún no registras comidas.
+                        </p>
+                        <p id="mensaje-registro">
+                            Completa el formulario para comenzar.
+                        </p>
+                    </div>
+                    <div class="resumen-tarjeta">
+                        <img src="img/hojita.png" alt="Información">
+                        <h3>Seguimiento informativo</h3>
+                        <p>Tus registros reflejan los alimentos que declaraste.</p>
+                        <p>
+                            No evalúa la absorción de hierro
+                            ni diagnostica anemia.
+                        </p>
+                    </div>
+                    <a href="#progreso" class="registro-ver-progreso" onclick="mostrarVista('progreso'); return false;">
+                        Ver mi progreso
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="progreso" class="vista">
+            <div class="progreso-contenedor">
+                <div class="progreso-hero">
+                    <div class="progreso-hero-texto">
+                        <p class="progreso-lema">SEGUIMIENTO DE TU ALIMENTACIÓN</p>
+                        <h1>
+                            Tu progreso,<br>
+                            <span>tus avances visibles.</span>
+                        </h1>
+                        <p class="progreso-descripcion">
+                            Revisa tus registros de alimentacion, identifica tus habitos
+                            y conoce como vas respecto a tus metas.
+                        </p>
+                        <div class="progreso-botones">
+                            <button type="button" class="progreso-boton-principal">
+                                Registrar comida
+                            </button>
+                            <button type="button" class="progreso-boton-secundario">
+                                Ver mis registros
+                            </button>
+                        </div>
+                    </div>
+                    <div class="progreso-hero-imagen">
+                        <img src="img/portada-plato.png" alt="Plato de comida nutritiva">
+                    </div>
+                </div>
+                <div class="registro-resumen resumen-progreso">
+                    <div class="resumen-tarjeta">
+                        <span class="progreso-icono">
+                            <img src="img/progreso-4.png" alt="progreso-4">
+                        </span>
+                        <h3>Registro de la semana</h3>
+                        <h2 id="total-progreso">0 de 7</h2>
+                        <p id="mensaje-registro">Comidas registradas</p>
+                    </div>
+                    <div class="resumen-tarjeta">
+                        <span class="progreso-icono">
+                            <img src="img/progreso-1.png" alt="progreso-1">
+                        </span>
+                        <h3>Comidas ricas en hierro</h3>
+                        <h2>0</h2>
+                        <p id="mensaje-registro">Esta semana</p>
+                    </div>
+                    <div class="resumen-tarjeta">
+                        <span class="progreso-icono">
+                            <img src="img/progreso-2.png" alt="progreso-2">
+                        </span>
+                        <h3>Constancia</h3>
+                        <h2>0%</h2>
+                        <p>Ultimos 7 dias</p>
+                    </div>
+                    <div class="resumen-tarjeta">
+                        <span class="progreso-icono">
+                            <img src="img/progreso-3.png" alt="progreso-3">
+                        </span>
+                        <h3>Meta personal</h3>
+                        <h2>0%</h2>
+                        <p>De tu objetivo semanal</p>
+                    </div>
+                </div>
+            </div>
+            <div class="progreso-paneles">
+                <div class="registro-semanal panel-progreso">
+                    <div class="registro-semanal texto">
+                        <h2>Tus registros semanales</h2>
+                        <p class="resumen-semanal-descripcion">Comidas registradas por dia</p>
+                        <h3>0 de 7</h3>
+                        <p class="resumen-semanal-descripcion">días con registros</p>
+                    </div>
+                    <div class="registro-semanal grafico">
+                        <div class="grafico-eje">
+                            <span>4</span>
+                            <span>3</span>
+                            <span>2</span>
+                            <span>1</span>
+                            <span>0</span>
+                        </div>
+                        <div class="grafico-barras">
+                            <div class="barra-dia">
+                                <div class="barra"></div>
+                                <span>Lun</span>
+                            </div>
+                            <div class="barra-dia">
+                                <div class="barra"></div>
+                                <span>Mar</span>
+                            </div>
+                            <div class="barra-dia">
+                                <div class="barra"></div>
+                                <span>Mié</span>
+                            </div>
+                            <div class="barra-dia">
+                                <div class="barra"></div>
+                                <span>Jue</span>
+                            </div>
+                            <div class="barra-dia">
+                                <div class="barra"></div>
+                                <span>Vie</span>
+                            </div>
+                            <div class="barra-dia">
+                                <div class="barra"></div>
+                                <span>Sáb</span>
+                            </div>
+                            <div class="barra-dia">
+                                <div class="barra"></div>
+                                <span>Dom</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="actividad-reciente panel-progreso">
+                    <div class="actividad-cabecera">
+                        <h2>Actividad reciente</h2>
+                        <button type="button" class="ver-todo">
+                            Ver todo <img src="img/arrow-right-sinfondo.png" alt="">
+                        </button>
+                    </div>
+                    <div class="actividad-reciente tarjeta">
+                        <div class="actividad-reciente imagen">
+                            <img src="platos/plato-1.webp" alt="Sangrecita">
+                        </div>
+                        <div class="actividad-reciente contenido">
+                            <h3>Sangrecita salteada con papas</h3>
+                            <div class="actividad-reciente descripcion">
+                                <p>Hoy, 13:24</p>
+                                <p>Rica en hierro</p>
+                            </div>
+                        </div>
+                        <button type="button" class="progreso-flecha verde" aria-label="Ver detalle del consumo"> <img src="img/arrow-right-sinfondo.png"
+                                alt=""> </button>
+                    </div>
+                    <div class="actividad-reciente tarjeta">
+                        <div class="actividad-reciente imagen">
+                            <img src="platos/plato-4.webp" alt="Anticuchos">
+                        </div>
+                        <div class="actividad-reciente contenido">
+                            <h3>Anticuchos de corazon</h3>
+                            <div class="actividad-reciente descripcion">
+                                <p>Ayer, 20:10</p>
+                                <p>Rica en hierro</p>
+                            </div>
+                        </div>
+                        <button type="button" class="progreso-flecha verde" aria-label="Ver detalle del consumo"> <img src="img/arrow-right-sinfondo.png"
+                                alt=""> </button>
+                    </div>
+                    <div class="actividad-reciente tarjeta">
+                        <div class="actividad-reciente imagen">
+                            <img src="platos/plato-3.webp" alt="cau-cau-bofe">
+                        </div>
+                        <div class="actividad-reciente contenido">
+                            <h3>Cau cau de bofe</h3>
+                            <div class="actividad-reciente descripcion">
+                                <p>Ayer, 13:10</p>
+                                <p>Fuente de hierro</p>
+                            </div>
+                        </div>
+                        <button type="button" class="progreso-flecha verde" aria-label="Ver detalle del consumo"> <img src="img/arrow-right-sinfondo.png"
+                                alt=""> </button>
+                    </div>
+                </div>
+                <div class="registro-resumen mensajes panel-progreso">
+                    <div class="resumen-tarjeta">
+                        <span class="progreso-icono">
+                            <img src="img/logro-destacado.webp" alt="logro">
+                        </span>
+                        <h3>Logro destacado</h3>
+                        <h2>¡Gran Constancia!</h2>
+                        <p>Registraste comidas durante 0 de 7 dias. Sigue así para
+                            alcanzar tu meta.
+                        </p>
+                    </div>
+                    <div class="resumen-tarjeta">
+                        <span class="progreso-icono">
+                            <img src="img/recomendacion.webp" alt="recomendacion">
+                        </span>
+                        <h3>Recomendación</h3>
+                        <p>Incluye 1-2 comidas mas ricas en hierro esta semana para
+                            acercarte a tu meta.
+                        </p>
+                        <button type="button" class="progreso-flecha naranja" aria-label="Explorar recetas"> <img src="img/arrow-right-sinfondo.png" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="perfil" class="vista">
+            <div class="perfil-contenedor">
+                <div class="progreso-hero">
+                    <div class="progreso-hero-texto">
+                        <p class="progreso-lema">TU ESPACIO PERSONAL</p>
+                        <h1>
+                            Tu cuenta, tu propia<br>
+                            <span>experiencia.</span>
+                        </h1>
+                        <p class="progreso-descripcion">
+                            Organiza tu informacion y preferencias para que Allsumaq
+                            se adapte a tus objetivos y estilo de alimentación.
+                        </p>
+                    </div>
+                    <div class="progreso-hero-imagen">
+                        <img src="platos/img-5.png" alt="Plato de comida">
+                    </div>
+                </div>
+                <div class="contenedores-usuario">
+                    <div class="contenedor perfil">
+                        <div class="datos">
+                            <div class="imagen-perfil">
+                                <img src="img/allsumaq_perfil_original.webp" alt="perfil">
+                            </div>
+                            <div class="datos-persona">
+                                <h2>estudiante allsumaq</h2>
+                                <h3>Usuario activo</h3>
+                            </div>
+                        </div>
+                        <nav class="opciones" aria-label="Opciones de mi perfil">
+                            <button type="button" class="opciones-perfil activo" data-panel="cuenta" aria-pressed="true">
+                                <span><img src="img/allsumaq_menu_mi_perfil.webp" alt=""></span><span>Mi perfil</span>
+                            </button>
+                            <button type="button" class="opciones-perfil" data-panel="favoritos" aria-pressed="false">
+                                <span><img src="img/allsumaq_menu_mis_favoritos.webp" alt=""></span><span>Mis favoritos</span>
+                            </button>
+                            <button type="button" class="opciones-perfil" data-panel="preferencias" aria-pressed="false">
+                                <span><img src="img/allsumaq_menu_preferencias_alimentarias.webp" alt=""></span><span>Preferencias alimentarias</span>
+                            </button>
+                            <button type="button" class="opciones-perfil" data-panel="zona" aria-pressed="false">
+                                <span><img src="img/allsumaq_menu_zona_referencia.webp" alt=""></span><span>Zona de referencia</span>
+                            </button>
+                            <button type="button" class="opciones-perfil" data-panel="privacidad" aria-pressed="false">
+                                <span><img src="img/allsumaq_menu_privacidad_notificaciones.webp" alt=""></span><span>Privacidad y notificaciones</span>
+                            </button>
+                        </nav>
+                    </div>
+                    <section class="perfil-panel-derecho" aria-label="Contenido de perfil">
+                        <div id="perfil-panel-contenido" aria-live="polite"></div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+    <br>
+    <footer class="footer">
+        <div class="footer-contenedor">
+            <div class="footer-informacion">
+                <h2>Allsumaq</h2>
+                <p class="footer-lema">SMART FOOD BRIGHTER YOU </p>
+                <p>
+                    Alimentación inteligente, accesible
+                    y nutritiva para tu día a día.
+                </p>
+            </div>
+            <div class="footer-contacto">
+                <h3>Contacto y redes sociales</h3>
+                <p>
+                    Correo:
+                    <a href="mailto:allsumaqoficial@gmail.com">
+                        allsumaqoficial@gmail.com
+                    </a>
+                </p>
+                <div class="footer-redes">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                        Facebook
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                        YouTube
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-inferior">
+            <p> &copy; 2026 Allsumaq. Todos los derechos reservados. </p>
+            <p>ODS 3 - Salud y bienestar</p>
+        </div>
+    </footer>
+    <div class="wtsp">
+        <img src="img/wtsp.webp" alt="wtsp">
+    </div>
+</body>
+
+</html>
