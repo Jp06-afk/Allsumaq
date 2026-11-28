@@ -8,6 +8,10 @@ window.CONFIG_MAPA = {
     brena: { nombre: "Breña", centro: [-12.059, -77.05] },
     victoria: { nombre: "La Victoria", centro: [-12.074, -77.019] },
     "jesus-maria": { nombre: "Jesús María", centro: [-12.077, -77.048] },
+    "surco": { nombre: "Santiago de Surco", centro: [-12.142, -76.990] },
+    "chorrillos": { nombre: "Chorrillos", centro: [-12.184, -77.010] },
+    "villa-el-salvador": { nombre: "Villa El Salvador", centro: [-12.211, -76.943] },
+    "villa-maria-del-triunfo": { nombre: "Villa María del Triunfo", centro: [-12.185, -76.950] },
     },
 };
 
@@ -17,123 +21,123 @@ window.ESTABLECIMIENTOS = [
     nombre: "Rest. La Buena Sazón",
     plato: "Sangrecita salteada con papas",
     distritoId: "jesus-maria",
-    coordenadas: [-12.0783, -77.0448],
+    coordenadas: [-12.07520, -77.04778],
     precio: 15,
     tipo: "salteado",
     hierro: "hemo",
-    ingredientes: "sangrecita, papa, cebolla",
+    ingredientes: "sangrecita, papa, cebolla, ajo y ají amarillo",
     imagen: "platos/plato-1.webp",
     imagenPlatoTransparente: "platos/plato-1.png",
     imagenEstablecimiento: "lugar/point-1.png",
-    direccion: "Zona de Jesús María, Lima. Referencia: -12.0783, -77.0448",
+    direccion: "Zona de Jesús María, Lima. Referencia: -12.07520, -77.04778",
     horario: "Lunes a sábado, 8:00 a. m. - 5:00 p. m.",
     tipoEstablecimiento: "Restaurante criollo",
     descripcion:
     "Propuesta criolla de Jesús María que presenta sangrecita salteada con papas como alternativa tradicional. Combina una preparación de origen animal con una guarnición cotidiana.",
     descripcionPlato:
-    "Referencia nutricional: 100 g de sangre de pollo sancochada aportan 52 mg de hierro y 19,8 g de proteína.",
+    "Sangrecita de textura menuda y suave, salteada con cebolla, ajo y un toque de ají amarillo. Las papas de bordes dorados contrastan con el aderezo jugoso y los tonos oscuros de la sangrecita, en una preparación de sabor criollo y picor ligero.",
     },
     {
     id: "el-encuentro",
     nombre: "Rest. El Encuentro",
     plato: "Bazo de res encebollado",
     distritoId: "lince",
-    coordenadas: [-12.0855, -77.0325],
+    coordenadas: [-12.08245, -77.03409],
     precio: 16,
     tipo: "salteado",
     hierro: "hemo",
-    ingredientes: "bazo, res, cebolla, arroz",
+    ingredientes: "bazo de res, cebolla, arroz, ajo, ají amarillo y comino",
     imagen: "platos/plato-2.webp",
     imagenPlatoTransparente: "platos/plato-2.png",
     imagenEstablecimiento: "lugar/point-2.png",
-    direccion: "Zona de Lince, Lima. Referencia: -12.0855, -77.0325",
+    direccion: "Zona de Lince, Lima. Referencia: -12.08245, -77.03409",
     horario: "Lunes a sábado, 11:00 a. m. - 5:00 p. m.",
     tipoEstablecimiento: "Restaurante",
     descripcion: "En esta ficha de Lince, el bazo encebollado representa una opción de cocina casera acompañada de arroz. Está pensado para explorar preparaciones menos habituales en el buscador.",
-    descripcionPlato: "Referencia nutricional: 100 g de bazo de res sancochado contienen 17,6 mg de hierro y 20,8 g de proteína."
+    descripcionPlato: "Láminas de bazo bañadas en un encebollado de ajo, ají amarillo y una pizca de comino. La cebolla queda suave y brillante, mientras la carne conserva una textura tierna con un punto firme; se sirve sobre arroz blanco que recoge los jugos del aderezo."
     },
     {
     id: "tradicion-criolla",
     nombre: "Rest. Tradición Criolla",
     plato: "Cau cau de bofe",
     distritoId: "brena",
-    coordenadas: [-12.0605, -77.0492],
+    coordenadas: [-12.06614, -77.04744],
     precio: 14,
     tipo: "guiso",
     hierro: "hemo",
-    ingredientes: "bofe, papa, hierbabuena",
+    ingredientes: "bofe, papa, hierbabuena, cebolla, ajo, ají amarillo y palillo",
     imagen: "platos/plato-3.webp",
     imagenPlatoTransparente: "platos/plato-3.png",
     imagenEstablecimiento: "lugar/point-3.png",
-    direccion: "Zona de Breña, Lima. Referencia: -12.0605, -77.0492",
+    direccion: "Zona de Breña, Lima. Referencia: -12.06614, -77.04744",
     horario: "Lunes a domingo, 11:00 a. m. - 6:00 p. m.",
     tipoEstablecimiento: "Restaurante criollo",
     descripcion: "Esta propuesta de cocina criolla de Breña destaca el cau cau de bofe, un guiso de papa y hierbabuena. Recupera una preparación tradicional de la mesa limeña.",
-    descripcionPlato: "Referencia nutricional: 100 g de bofe de res registran 6,5 mg de hierro y 17,2 g de proteína. La papa aporta energía y la hierbabuena, aroma."
+    descripcionPlato: "Cubitos de bofe y papa cocidos en un aderezo de cebolla, ajo y ají amarillo, con el color dorado del palillo. El guiso queda espeso, con papas suaves y bofe de textura ligeramente elástica; la hierbabuena aporta un aroma fresco que acompaña cada cucharada."
     },
     {
     id: "don-luis",
     nombre: "Anticuchería Don Luis",
     plato: "Anticuchos con papas",
     distritoId: "victoria",
-    coordenadas: [-12.0755, -77.0212],
+    coordenadas: [-12.07514, -77.02356],
     precio: 12,
     tipo: "parrilla",
     hierro: "hemo",
-    ingredientes: "corazón de res, papa, choclo",
+    ingredientes: "corazón de res, papa, choclo, ají panca, ajo, comino y vinagre",
     imagen: "platos/plato-4.webp",
     imagenPlatoTransparente: "platos/plato-4.png",
     imagenEstablecimiento: "lugar/point-4.png",
-    direccion: "Zona de La Victoria, Lima. Referencia: -12.0755, -77.0212",
+    direccion: "Zona de La Victoria, Lima. Referencia: -12.07514, -77.02356",
     horario: "Martes a domingo, 5:00 p. m. - 11:00 p. m.",
     tipoEstablecimiento: "Anticuchería",
     descripcion: "Anticuchería de ejemplo en La Victoria centrada en la preparación a la parrilla. Los anticuchos con papa y choclo permiten representar una alternativa habitual de comida vespertina.",
-    descripcionPlato: "Referencia nutricional: 100 g de corazón de res contienen 3,6 mg de hierro y 16,6 g de proteína. Papa y choclo aportan carbohidratos."
+    descripcionPlato: "Trozos de corazón macerados con ají panca, ajo, comino y vinagre, llevados a la parrilla hasta lograr una superficie tostada. El adobo rojizo deja un sabor profundo y ligeramente ahumado; las papas suaves y el choclo de granos dulces equilibran la textura firme de los anticuchos."
     },
     {
     id: "casa-grano",
     nombre: "Rest. Casa del Grano",
     plato: "Garbanzos guisados con verduras",
     distritoId: "jesus-maria",
-    coordenadas: [-12.0725, -77.046],
+    coordenadas: [-12.07272, -77.05031],
     precio: 12,
     tipo: "guiso",
     hierro: "no-hemo",
-    ingredientes: "garbanzos, zanahoria, espinaca",
+    ingredientes: "garbanzos, zanahoria, espinaca, cebolla, ajo y comino",
     imagen: "platos/plato-20.webp",
     imagenPlatoTransparente: "platos/plato-20.png",
     imagenEstablecimiento: "lugar/point-20.png",
-    direccion: "Zona de Jesús María, Lima. Referencia: -12.0725, -77.0460",
+    direccion: "Zona de Jesús María, Lima. Referencia: -12.07272, -77.05031",
     horario: "Lunes a sábado, 9:00 a. m. - 5:00 p. m.",
     tipoEstablecimiento: "Restaurante de comida saludable",
     descripcion: "Opción de alimentación basada en legumbres de Jesús María. El guiso de garbanzos con zanahoria y espinaca propone una combinación vegetal sencilla para el almuerzo.",
-    descripcionPlato: "Referencia nutricional: 100 g de garbanzos cocidos aportan aprox. 2,9 mg de hierro, 8,9 g de proteína y 7,6 g de fibra."
+    descripcionPlato: "Garbanzos tiernos guisados sobre un sofrito de cebolla y ajo, perfumados con un toque de comino. Su interior cremoso contrasta con los cubitos de zanahoria y las hojas suaves de espinaca, que pintan de naranja y verde un guiso cálido y de jugo espeso."
     },
     {
     id: "buen-guiso",
     nombre: "Rest. El Buen Guiso",
     plato: "Lentejas guisadas con arroz",
     distritoId: "lince",
-    coordenadas: [-12.086, -77.034],
+    coordenadas: [-12.08470, -77.03571],
     precio: 9,
     tipo: "guiso",
     hierro: "no-hemo",
-    ingredientes: "lentejas, arroz, cebolla",
+    ingredientes: "lentejas, arroz, cebolla, ajo y comino",
     imagen: "platos/plato-19.webp",
     imagenPlatoTransparente: "platos/plato-19.png",
     imagenEstablecimiento: "lugar/point-19.png",
-    direccion: "Zona de Lince, Lima. Referencia: -12.0860, -77.0340",
+    direccion: "Zona de Lince, Lima. Referencia: -12.08470, -77.03571",
     horario: "Lunes a sábado, 8:00 a. m. - 4:00 p. m.",
     tipoEstablecimiento: "Restaurante de menú",
     descripcion: "Restaurante de menú de referencia en Lince que presenta lentejas con arroz. Es una combinación familiar de legumbres y cereal, útil para explorar opciones de presupuesto accesible.",
-    descripcionPlato: "Referencia nutricional: 100 g de lentejas chicas cocidas contienen 1,7 mg de hierro, 6,4 g de proteína y 7,9 g de fibra."
+    descripcionPlato: "Lentejas cocidas lentamente con un aderezo de cebolla y ajo, y el aroma suave del comino. Se sirven cremosas, con algunos granos enteros y un jugo que se extiende sobre el arroz blanco y graneado, creando un contraste de texturas en cada bocado."
     },
     {
     id: "olla-limena",
     nombre: "Rest. La Olla Limeña",
     plato: "Frejoles con quinua",
     distritoId: "lince",
-    coordenadas: [-12.0835, -77.032],
+    coordenadas: [-12.08794, -77.03419],
     precio: 13,
     tipo: "guiso",
     hierro: "no-hemo",
@@ -141,113 +145,113 @@ window.ESTABLECIMIENTOS = [
     imagen: "platos/plato-18.webp",
     imagenPlatoTransparente: "platos/plato-18.png",
     imagenEstablecimiento: "lugar/point-18.png",
-    direccion: "Zona de Lince, Lima. Referencia: -12.0835, -77.0320",
+    direccion: "Zona de Lince, Lima. Referencia: -12.08794, -77.03419",
     horario: "Lunes a sábado, 11:00 a. m. - 5:00 p. m.",
     tipoEstablecimiento: "Restaurante criollo",
     descripcion: "Ficha de cocina criolla en Lince que combina frejoles con quinua. Su propuesta reúne una legumbre tradicional y un grano andino en una misma preparación.",
-    descripcionPlato: "Referencia nutricional: 100 g de frejol bayo cocido aportan 3,19 mg de hierro y 9,8 g de proteína; 100 g de quinua cocida, 1,6 mg de hierro."
+    descripcionPlato: "Frejoles suaves y de caldo cremoso, sazonados con ajo y cebolla dorados a fuego lento. La quinua aporta pequeños granos de textura delicada que se distinguen entre los frejoles, formando una combinación de tonos crema y dorados, con sabor a cocina casera."
     },
     {
     id: "parrillita-lince",
     nombre: "Rest. La Parrillita",
     plato: "Brochetas de hígado de res",
     distritoId: "lince",
-    coordenadas: [-12.0875, -77.0305],
+    coordenadas: [-12.08678, -77.04237],
     precio: 18,
     tipo: "parrilla",
     hierro: "hemo",
-    ingredientes: "hígado de res, pimiento, papa",
+    ingredientes: "hígado de res, pimiento, papa, ajo, limón y comino",
     imagen: "platos/plato-17.webp",
     imagenPlatoTransparente: "platos/plato-17.png",
     imagenEstablecimiento: "lugar/point-17.png",
-    direccion: "Zona de Lince, Lima. Referencia: -12.0875, -77.0305",
+    direccion: "Zona de Lince, Lima. Referencia: -12.08678, -77.04237",
     horario: "Martes a domingo, 12:00 p. m. - 10:00 p. m.",
     tipoEstablecimiento: "Restaurante de parrillas",
     descripcion: "Alternativa de parrilla en Lince que incorpora brochetas de hígado con pimiento y papa. La ficha destaca una forma distinta de presentar vísceras en una comida.",
-    descripcionPlato: "Referencia nutricional: 100 g de hígado de res frito sin sal contienen 4,34 mg de hierro y 21,5 g de proteína. El hígado también aporta vitamina A."
+    descripcionPlato: "Brochetas de hígado sazonadas con ajo, limón y comino, alternadas con pimiento y doradas a la parrilla. Los trozos tienen una superficie tostada y un centro de textura suave; el pimiento aporta dulzor y color, acompañado de papas cocidas que recogen los jugos."
     },
     {
     id: "sazon-lince",
     nombre: "Rest. Sazón de Lince",
     plato: "Bazo salteado con papas",
     distritoId: "lince",
-    coordenadas: [-12.084, -77.035],
+    coordenadas: [-12.08073, -77.03634],
     precio: 15,
     tipo: "salteado",
     hierro: "hemo",
-    ingredientes: "bazo de res, papa, cebolla",
+    ingredientes: "bazo de res, papa, cebolla, ajo y ají amarillo",
     imagen: "platos/plato-16.webp",
     imagenPlatoTransparente: "platos/plato-16.png",
     imagenEstablecimiento: "lugar/point-16.png",
-    direccion: "Zona de Lince, Lima. Referencia: -12.0840, -77.0350",
+    direccion: "Zona de Lince, Lima. Referencia: -12.08073, -77.03634",
     horario: "Lunes a sábado, 10:00 a. m. - 6:00 p. m.",
     tipoEstablecimiento: "Restaurante",
     descripcion: "Propuesta de restaurante en Lince con un salteado de bazo, papa y cebolla. Su preparación combina trozos de origen animal con una guarnición típica de la cocina casera.",
-    descripcionPlato: "Referencia nutricional: 100 g de bazo de res sancochado aportan 17,6 mg de hierro y 20,8 g de proteína."
+    descripcionPlato: "Bazo cortado en trozos y salteado con cebolla, ajo y ají amarillo hasta quedar cubierto por un aderezo brillante. Las papas doradas por fuera y suaves por dentro acompañan la textura firme de la carne, mientras la cebolla aporta un dulzor ligero al fondo picante."
     },
     {
     id: "quinua-saludable",
     nombre: "Rest. Quinua Saludable",
     plato: "Quinua salteada con espinaca",
     distritoId: "lince",
-    coordenadas: [-12.089, -77.033],
+    coordenadas: [-12.08622, -77.02667],
     precio: 16,
     tipo: "salteado",
     hierro: "no-hemo",
-    ingredientes: "quinua, espinaca, pimiento",
+    ingredientes: "quinua, espinaca, pimiento, ajo, limón y aceite",
     imagen: "platos/plato-15.webp",
     imagenPlatoTransparente: "platos/plato-15.png",
     imagenEstablecimiento: "lugar/point-15.png",
-    direccion: "Zona de Lince, Lima. Referencia: -12.0890, -77.0330",
+    direccion: "Zona de Lince, Lima. Referencia: -12.08622, -77.02667",
     horario: "Lunes a sábado, 8:00 a. m. - 7:00 p. m.",
     tipoEstablecimiento: "Restaurante de comida saludable",
     descripcion: "Alternativa vegetal de Lince que presenta quinua salteada con espinaca y pimiento. Permite identificar una preparación con cereales andinos y verduras.",
-    descripcionPlato: "Referencia nutricional: 100 g de quinua cocida aportan 1,6 mg de hierro, 2,8 g de proteína y 16,3 g de carbohidratos. El pimiento puede sumar vitamina C al plato."
+    descripcionPlato: "Quinua salteada con ajo y unas gotas de limón, con granos sueltos y ligeramente húmedos. Entre ellos aparecen hojas verdes de espinaca y tiras de pimiento de color vivo, que conservan un punto firme y aportan dulzor frente al toque fresco del aliño."
     },
     {
     id: "tradicion-brena",
     nombre: "Rest. La Tradición de Breña",
     plato: "Cau cau de mondongo",
     distritoId: "brena",
-    coordenadas: [-12.0615, -77.0475],
+    coordenadas: [-12.05103, -77.04765],
     precio: 13,
     tipo: "guiso",
     hierro: "hemo",
-    ingredientes: "mondongo, papa, hierbabuena",
+    ingredientes: "mondongo, papa, hierbabuena, cebolla, ajo, ají amarillo y palillo",
     imagen: "platos/plato-14.webp",
     imagenPlatoTransparente: "platos/plato-14.png",
     imagenEstablecimiento: "lugar/point-14.png",
-    direccion: "Zona de Breña, Lima. Referencia: -12.0615, -77.0475",
+    direccion: "Zona de Breña, Lima. Referencia: -12.05103, -77.04765",
     horario: "Lunes a domingo, 11:00 a. m. - 5:00 p. m.",
     tipoEstablecimiento: "Restaurante criollo",
     descripcion: "Propuesta de restaurante criollo de Breña dedicada al cau cau de mondongo. Este plato utiliza papa y hierbabuena en una combinación reconocible de la gastronomía limeña.",
-    descripcionPlato: "Referencia nutricional: 100 g de mondongo de res sancochado contienen 1,33 mg de hierro y 10,6 g de proteína."
+    descripcionPlato: "Mondongo tierno y papas en cubos, envueltos en una salsa amarilla de cebolla, ajo, ají y palillo. La papa espesa el guiso y acompaña la textura suave y ligeramente elástica del mondongo; la hierbabuena picada deja un aroma fresco sobre su superficie dorada."
     },
     {
     id: "sangrecita-casa",
     nombre: "Rest. Sangrecita de la Casa",
     plato: "Sangrecita salteada con yuca",
     distritoId: "brena",
-    coordenadas: [-12.0585, -77.0505],
+    coordenadas: [-12.06361, -77.05287],
     precio: 11,
     tipo: "salteado",
     hierro: "hemo",
-    ingredientes: "sangrecita, yuca, cebolla",
+    ingredientes: "sangrecita, yuca, cebolla, ajo y ají amarillo",
     imagen: "platos/plato-13.webp",
     imagenPlatoTransparente: "platos/plato-13.png",
     imagenEstablecimiento: "lugar/point-13.png",
-    direccion: "Zona de Breña, Lima. Referencia: -12.0585, -77.0505",
+    direccion: "Zona de Breña, Lima. Referencia: -12.06361, -77.05287",
     horario: "Lunes a sábado, 7:00 a. m. - 2:00 p. m.",
     tipoEstablecimiento: "Puesto de comida",
     descripcion: "Puesto de comida de ejemplo en Breña cuyo plato de referencia es sangrecita salteada con yuca. Presenta una opción de preparación sencilla con acompañamiento de raíz cocida.",
-    descripcionPlato: "Referencia nutricional: si se emplea sangre de pollo sancochada, 100 g aportan 52 mg de hierro y 19,8 g de proteína."
+    descripcionPlato: "Sangrecita salteada con un aderezo de ajo, cebolla y ají amarillo, de sabor cálido y picor suave. Su textura fina y desmenuzada se sirve junto a trozos de yuca blanca, suaves y harinosos, que contrastan con el color oscuro y el brillo del salteado."
     },
     {
     id: "granos-oro",
     nombre: "Rest. Granos de Oro",
     plato: "Frejoles negros guisados",
     distritoId: "brena",
-    coordenadas: [-12.063, -77.051],
+    coordenadas: [-12.05889, -77.05558],
     precio: 10,
     tipo: "guiso",
     hierro: "no-hemo",
@@ -255,158 +259,572 @@ window.ESTABLECIMIENTOS = [
     imagen: "platos/plato-12.webp",
     imagenPlatoTransparente: "platos/plato-12.png",
     imagenEstablecimiento: "lugar/point-12.png",
-    direccion: "Zona de Breña, Lima. Referencia: -12.0630, -77.0510",
+    direccion: "Zona de Breña, Lima. Referencia: -12.05889, -77.05558",
     horario: "Lunes a sábado, 8:00 a. m. - 4:00 p. m.",
     tipoEstablecimiento: "Restaurante de menú",
     descripcion: "Menú de referencia en Breña que pone en primer plano los frejoles negros guisados con arroz. Su combinación destaca el uso de legumbres en una comida casera.",
-    descripcionPlato: "Referencia nutricional: 100 g de frejoles negros sancochados contienen 2,3 mg de hierro, 9,8 g de proteína y 9,1 g de fibra."
+    descripcionPlato: "Frejoles negros cocidos hasta formar un caldo espeso, con ajo dorado que resalta su sabor terroso y suave. Los granos conservan la piel delicada y un interior cremoso, servidos junto a arroz blanco y suelto que destaca frente al tono oscuro del guiso."
     },
     {
     id: "bocados-barrio",
     nombre: "Rest. Bocados del Barrio",
     plato: "Bofe salteado con papas",
     distritoId: "brena",
-    coordenadas: [-12.0595, -77.047],
+    coordenadas: [-12.05754, -77.04193],
     precio: 14,
     tipo: "salteado",
     hierro: "hemo",
-    ingredientes: "bofe de res, papa, cebolla",
+    ingredientes: "bofe de res, papa, cebolla, ajo y ají amarillo",
     imagen: "platos/plato-11.webp",
     imagenPlatoTransparente: "platos/plato-11.png",
     imagenEstablecimiento: "lugar/point-11.png",
-    direccion: "Zona de Breña, Lima. Referencia: -12.0595, -77.0470",
+    direccion: "Zona de Breña, Lima. Referencia: -12.05754, -77.04193",
     horario: "Lunes a sábado, 11:00 a. m. - 6:00 p. m.",
     tipoEstablecimiento: "Restaurante",
     descripcion: "Propuesta de restaurante de Breña con bofe salteado, cebolla y papas. Representa una preparación tradicional que permite conocer otras fuentes animales de hierro.",
-    descripcionPlato: "Referencia nutricional: 100 g de bofe de res registran 6,5 mg de hierro y 17,2 g de proteína. La cantidad final cambia según la cocción y la proporción de papas."
+    descripcionPlato: "Trozos de bofe salteados a fuego vivo con cebolla, ajo y ají amarillo, hasta tomar un ligero dorado. El bofe conserva una textura porosa y firme, acompañado de papas suaves y cebolla brillante que envuelve el conjunto en un aderezo de picor moderado."
     },
     {
     id: "el-quinual",
     nombre: "Rest. El Quinual",
     plato: "Quinua guisada con lentejas",
     distritoId: "brena",
-    coordenadas: [-12.0565, -77.049],
+    coordenadas: [-12.05491, -77.04581],
     precio: 17,
     tipo: "guiso",
     hierro: "no-hemo",
-    ingredientes: "quinua, lentejas, zanahoria",
+    ingredientes: "quinua, lentejas, zanahoria, cebolla, ajo y comino",
     imagen: "platos/plato-10.webp",
     imagenPlatoTransparente: "platos/plato-10.png",
     imagenEstablecimiento: "lugar/point-10.png",
-    direccion: "Zona de Breña, Lima. Referencia: -12.0565, -77.0490",
+    direccion: "Zona de Breña, Lima. Referencia: -12.05491, -77.04581",
     horario: "Lunes a sábado, 9:00 a. m. - 5:00 p. m.",
     tipoEstablecimiento: "Restaurante de comida saludable",
     descripcion: "Alternativa de cocina vegetal en Breña que reúne quinua, lentejas y zanahoria en un guiso. La combinación aporta variedad de granos y legumbres al catálogo.",
-    descripcionPlato: "Referencia nutricional: por separado, 100 g de quinua cocida contienen 1,6 mg de hierro y 100 g de lentejas chicas cocidas, 1,7 mg."
+    descripcionPlato: "Guiso espeso de quinua y lentejas con un sofrito de cebolla, ajo y una pizca de comino. Los pequeños granos de quinua se mezclan con lentejas tiernas y cubitos naranjas de zanahoria, dando una textura cremosa con pequeños contrastes y un aroma de cocción lenta."
     },
     {
     id: "fogon-victoriano",
     nombre: "Rest. Fogón Victoriano",
     plato: "Anticuchos de corazón",
     distritoId: "victoria",
-    coordenadas: [-12.0765, -77.02],
+    coordenadas: [-12.05977, -77.02961],
     precio: 15,
     tipo: "parrilla",
     hierro: "hemo",
-    ingredientes: "corazón de res, papa, choclo",
+    ingredientes: "corazón de res, papa, choclo, ají panca, ajo, comino y vinagre",
     imagen: "platos/plato-9.webp",
     imagenPlatoTransparente: "platos/plato-9.png",
     imagenEstablecimiento: "lugar/point-9.png",
-    direccion: "Zona de La Victoria, Lima. Referencia: -12.0765, -77.0200",
+    direccion: "Zona de La Victoria, Lima. Referencia: -12.05977, -77.02961",
     horario: "Martes a domingo, 5:00 p. m. - 11:00 p. m.",
     tipoEstablecimiento: "Anticuchería",
     descripcion: "Ficha de anticuchería en La Victoria que presenta corazón de res a la parrilla con papa y choclo. Es una referencia de la tradición anticuchera limeña.",
-    descripcionPlato: "Referencia nutricional: 100 g de corazón de res aportan 3,6 mg de hierro, 16,6 g de proteína y 3,5 g de grasa."
+    descripcionPlato: "Corazón de res ensartado y pincelado con un adobo de ají panca, ajo, vinagre y comino. La parrilla dibuja bordes tostados sobre su superficie rojiza y deja un aroma ahumado; se acompaña de papas tiernas y choclo que aporta un contraste dulce al sabor del aderezo."
     },
     {
     id: "sazon-mercado",
     nombre: "Rest. Sazón del Mercado",
     plato: "Hígado de pollo salteado",
     distritoId: "victoria",
-    coordenadas: [-12.0735, -77.022],
+    coordenadas: [-12.064661, -77.01475],
     precio: 12,
     tipo: "salteado",
     hierro: "hemo",
-    ingredientes: "hígado de pollo, cebolla, arroz",
+    ingredientes: "hígado de pollo, cebolla, arroz, ajo y ají amarillo",
     imagen: "platos/plato-8.webp",
     imagenPlatoTransparente: "platos/plato-8.png",
     imagenEstablecimiento: "lugar/point-8.png",
-    direccion: "Zona de La Victoria, Lima. Referencia: -12.0735, -77.0220",
+    direccion: "Zona de La Victoria, Lima. Referencia: -12.064661, -77.01475",
     horario: "Lunes a sábado, 7:00 a. m. - 3:00 p. m.",
     tipoEstablecimiento: "Puesto de comida",
     descripcion: "Puesto de comida de ejemplo en La Victoria con hígado de pollo salteado, cebolla y arroz. Representa una alternativa de comida preparada para el almuerzo.",
-    descripcionPlato: "Referencia nutricional: 100 g de hígado de pollo sancochado aportan 13,86 mg de hierro y 23,9 g de proteína."
+    descripcionPlato: "Higaditos de pollo salteados con cebolla y un aderezo de ajo y ají amarillo. Quedan dorados por fuera y suaves al comer, cubiertos por jugos brillantes y acompañados de arroz blanco; las tiras de cebolla aportan dulzor y un contraste ligero de textura."
     },
     {
     id: "olla-victoria",
     nombre: "Rest. La Olla de la Victoria",
     plato: "Lentejas guisadas con verduras",
     distritoId: "victoria",
-    coordenadas: [-12.0775, -77.023],
+    coordenadas: [-12.07645, -77.01602],
     precio: 9,
     tipo: "guiso",
     hierro: "no-hemo",
-    ingredientes: "lentejas, zanahoria, espinaca",
+    ingredientes: "lentejas, zanahoria, espinaca, cebolla y ajo",
     imagen: "platos/plato-7.webp",
     imagenPlatoTransparente: "platos/plato-7.png",
     imagenEstablecimiento: "lugar/point-7.png",
-    direccion: "Zona de La Victoria, Lima. Referencia: -12.0775, -77.0230",
+    direccion: "Zona de La Victoria, Lima. Referencia: -12.07645, -77.01602",
     horario: "Lunes a sábado, 8:00 a. m. - 4:00 p. m.",
     tipoEstablecimiento: "Restaurante de menú",
     descripcion: "Restaurante de menú de referencia en La Victoria que propone lentejas guisadas con zanahoria y espinaca. Se enfoca en una combinación vegetal cotidiana y económica.",
-    descripcionPlato: "Referencia nutricional: 100 g de lentejas chicas cocidas contienen 1,7 mg de hierro, 6,4 g de proteína y 7,9 g de fibra."
+    descripcionPlato: "Lentejas guisadas con cebolla y ajo, en un jugo espeso que recoge el dulzor de la zanahoria. Los granos tiernos se mezclan con espinaca suave, formando un plato de tonos pardos, verdes y naranjas, con textura cremosa y pequeños trozos de verdura en cada cucharada."
     },
     {
     id: "brasas-barrio",
     nombre: "Rest. Brasas del Barrio",
     plato: "Bofe a la parrilla con papas",
     distritoId: "victoria",
-    coordenadas: [-12.079, -77.019],
+    coordenadas: [-12.06110, -77.00774],
     precio: 19,
     tipo: "parrilla",
     hierro: "hemo",
-    ingredientes: "bofe de res, papa, ají",
+    ingredientes: "bofe de res, papa, ají panca, ajo, comino y vinagre",
     imagen: "platos/plato-6.webp",
     imagenPlatoTransparente: "platos/plato-6.png",
     imagenEstablecimiento: "lugar/point-6.png",
-    direccion: "Zona de La Victoria, Lima. Referencia: -12.0790, -77.0190",
+    direccion: "Zona de La Victoria, Lima. Referencia: -12.06110, -77.00774",
     horario: "Martes a domingo, 12:00 p. m. - 10:00 p. m.",
     tipoEstablecimiento: "Restaurante de parrillas",
     descripcion: "Alternativa de parrilla de La Victoria que presenta bofe acompañado de papas y ají. La ficha permite explorar una víscera preparada fuera del guiso habitual.",
-    descripcionPlato: "Referencia nutricional: 100 g de bofe de res registran 6,5 mg de hierro y 17,2 g de proteína."
+    descripcionPlato: "Bofe sazonado con ají panca, ajo, comino y vinagre, dorado a la parrilla para concentrar el sabor del adobo. Su superficie tostada y ligeramente crujiente contrasta con el interior firme y poroso, acompañado de papas suaves y los tonos rojizos del ají."
     },
     {
     id: "cocina-natural",
     nombre: "Rest. Cocina Natural",
     plato: "Tarwi guisado con verduras",
     distritoId: "victoria",
-    coordenadas: [-12.074, -77.0185],
+    coordenadas: [-12.06547, -77.01033],
     precio: 22,
     tipo: "guiso",
     hierro: "no-hemo",
-    ingredientes: "tarwi, zanahoria, pimiento",
+    ingredientes: "tarwi, zanahoria, pimiento, cebolla, ajo y ají amarillo",
     imagen: "platos/plato-5.webp",
     imagenPlatoTransparente: "platos/plato-5.png",
     imagenEstablecimiento: "lugar/point-5.png",
-    direccion: "Zona de La Victoria, Lima. Referencia: -12.0740, -77.0185",
+    direccion: "Zona de La Victoria, Lima. Referencia: -12.06547, -77.01033",
     horario: "Lunes a sábado, 9:00 a. m. - 7:00 p. m.",
     tipoEstablecimiento: "Restaurante de comida saludable",
     descripcion: "Propuesta de alimentación vegetal en La Victoria que incluye tarwi guisado con zanahoria y pimiento. Presenta una leguminosa andina como ingrediente central.",
-    descripcionPlato: "Referencia nutricional: 100 g de tarwi cocido con cáscara aportan 1,4 mg de hierro, 11,6 g de proteína y 2,8 g de fibra."
+    descripcionPlato: "Tarwi guisado en un aderezo suave de cebolla, ajo y ají amarillo, con zanahoria y pimiento. Los granos claros, de interior mantecoso y consistencia firme, quedan envueltos en una salsa ligera donde resaltan los colores de las verduras y su dulzor natural."
+    },
+    {
+        id: "surco-sabor-tinoco",
+        nombre: "Rest. Sabor de Surco",
+        plato: "Caigua rellena con higadito y cañihua",
+        distritoId: "surco",
+        coordenadas: [-12.14330, -76.98595],
+        precio: 15,
+        tipo: "guiso",
+        hierro: "hemo",
+        ingredientes: "caigua, hígado de pollo, cañihua, cebolla, ajo, ají amarillo, pan rallado, leche, aguaymanto, queso fresco, huevo sancochado, arroz y ensalada de col, zanahoria y rabanito",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Los 4 Sabores, Av. Andrés Tinoco 440, Santiago de Surco, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 10:00 a. m. - 7:00 p. m.",
+        tipoEstablecimiento: "Restaurante",
+        referenciaReal: "Los 4 Sabores, Av. Andrés Tinoco 440",
+        tiempoObtencion: 8,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Santiago de Surco con caigua rellena con higadito y cañihua. El marcador corresponde a Los 4 Sabores, Av. Andrés Tinoco 440; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Caiguas de pulpa suave rellenas de higadito y cañihua, sazonados con un aderezo de ajo, cebolla y ají amarillo. El queso aporta cremosidad y el aguaymanto una nota ácida; al abrir la caigua verde se descubre el relleno de granos menudos, acompañado de arroz y ensalada crujiente.",
+        referenciasHierro: ["higadoPollo"],
+        fuentePlato: "https://cdn.www.gob.pe/uploads/document/file/1304197/Segunda%20edici%C3%B3n%20del%20Recetario%20Andino.pdf",
+        fuentePlatoNombre: "Minam · Recetario andino",
+    },
+    {
+        id: "surco-alegria-criolla",
+        nombre: "Rest. Alegría Criolla",
+        plato: "Choritos a la chalaca",
+        distritoId: "surco",
+        coordenadas: [-12.16082, -76.98927],
+        precio: 14,
+        tipo: "ensalada",
+        hierro: "hemo",
+        ingredientes: "choros, cebolla roja, tomate, choclo cocido, rocoto, culantro, limón y aceite",
+        imagen: "platos/receta-fondo-2.png",
+        imagenAlt: "Imagen referencial de Choritos a la chalaca",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Cevichería Don Álex, Av. Los Próceres, Santiago de Surco, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a domingo, 11:00 a. m. - 5:00 p. m.",
+        tipoEstablecimiento: "Cevichería",
+        referenciaReal: "Cevichería Don Álex, Av. Los Próceres",
+        tiempoObtencion: 10,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Santiago de Surco con choritos a la chalaca. El marcador corresponde a Cevichería Don Álex, Av. Los Próceres; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Choros tiernos al vapor, cubiertos con una chalaquita de cebolla, tomate, rocoto y culantro bañada en limón. La carne suave contrasta con las verduras crujientes y el choclo dulce; los pequeños cubos rojos, verdes y blancos llenan cada valva con un aliño fresco y ligeramente picante.",
+        referenciasHierro: ["choros"],
+        fuentePlato: "https://sibarita.pe/receta/choritos-a-la-chalaca/",
+        fuentePlatoNombre: "Sibarita · Choritos a la chalaca",
+    },
+    {
+        id: "surco-grano-andino",
+        nombre: "Rest. Grano Andino",
+        plato: "Solterito arequipeño",
+        distritoId: "surco",
+        coordenadas: [-12.08544, -76.96984],
+        precio: 13,
+        tipo: "ensalada",
+        hierro: "no-hemo",
+        ingredientes: "habas, choclo, queso fresco, tomate, cebolla roja, aceitunas, rocoto, perejil, limón y aceite",
+        imagen: "platos/receta-fondo-1.png",
+        imagenAlt: "Imagen referencial de Solterito arequipeño",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Marianne Café Restaurant, zona Universidad de Lima, Santiago de Surco, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 8:00 a. m. - 6:00 p. m.",
+        tipoEstablecimiento: "Cafetería-restaurante",
+        referenciaReal: "Marianne Café Restaurant, zona Universidad de Lima",
+        tiempoObtencion: 6,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Santiago de Surco con solterito arequipeño. El marcador corresponde a Marianne Café Restaurant, zona Universidad de Lima; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Habas tiernas, choclo y cubos de queso fresco mezclados con tomate, cebolla y aceitunas, en un aliño de limón, aceite y perejil. La suavidad de las legumbres y el queso contrasta con la cebolla crujiente, entre verdes, rojos y blancos realzados por el toque picante del rocoto.",
+        referenciasHierro: ["habas"],
+        fuentePlato: "https://labuenanutricion.com/wp-content/uploads/2023/05/Recetario-Lacteo-AGOSTO-2022.pdf",
+        fuentePlatoNombre: "La Buena Nutrición · Recetario lácteo",
+    },
+    {
+        id: "surco-sarten-casero",
+        nombre: "Rest. Sartén Casero",
+        plato: "Ceviche de champiñones",
+        distritoId: "surco",
+        coordenadas: [-12.16309, -76.99061],
+        precio: 16,
+        tipo: "ensalada",
+        hierro: "no-hemo",
+        ingredientes: "champiñones, cebolla roja, ají limo, ajo, culantro, limón, camote cocido, choclo cocido y lechuga",
+        imagen: "platos/receta-fondo-8.png",
+        imagenAlt: "Imagen referencial de Ceviche de champiñones",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Cevichería La Chalupa, Av. Los Próceres, Santiago de Surco, Lima. Oferta del plato ilustrativa.",
+        horario: "Martes a domingo, 11:00 a. m. - 6:00 p. m.",
+        tipoEstablecimiento: "Cevichería",
+        referenciaReal: "Cevichería La Chalupa, Av. Los Próceres",
+        tiempoObtencion: 12,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Santiago de Surco con ceviche de champiñones. El marcador corresponde a Cevichería La Chalupa, Av. Los Próceres; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Láminas de champiñón bañadas en limón con ajo, ají limo y culantro, de sabor cítrico y picante. Los champiñones mantienen una textura firme y delicada, junto a cebolla crujiente, camote de pulpa naranja y choclo dulce que contrastan con el verde de la lechuga.",
+        referenciasHierro: ["champinones"],
+        fuentePlato: "https://www.yanuq.com/buscador.asp?idreceta=662",
+        fuentePlatoNombre: "Yanuq · Ceviche de champiñones",
+    },
+    {
+        id: "chorrillos-brasas-villa",
+        nombre: "Rest. Brasas de Villa",
+        plato: "Pollo a la plancha con ensalada",
+        distritoId: "chorrillos",
+        coordenadas: [-12.17317, -77.02005],
+        precio: 18,
+        tipo: "plancha",
+        hierro: "hemo",
+        ingredientes: "pechuga de pollo sin piel, lechuga, tomate, pepino, zanahoria, limón, ajo y aceite",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: CoCo's Burger, Av. Defensores del Morro, Chorrillos, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 11:00 a. m. - 9:00 p. m.",
+        tipoEstablecimiento: "Restaurante de comida rápida",
+        referenciaReal: "CoCo's Burger, Av. Defensores del Morro",
+        tiempoObtencion: 12,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Chorrillos con pollo a la plancha con ensalada. El marcador corresponde a CoCo's Burger, Av. Defensores del Morro; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Pechuga sazonada con ajo y limón, cocinada a la plancha hasta formar una superficie dorada y un interior tierno. Se acompaña de lechuga, pepino, tomate y zanahoria con aliño cítrico, que suman frescura, textura crujiente y colores vivos alrededor del pollo.",
+        referenciasHierro: ["pollo"],
+        fuentePlato: "https://www.recetasnestle.com.pe/recetas/pollo-a-la-plancha",
+        fuentePlatoNombre: "Recetas Nestlé · Pollo a la plancha",
+    },
+    {
+        id: "chorrillos-huerto-verde",
+        nombre: "Rest. Huerto Verde",
+        plato: "Ensalada de pallares",
+        distritoId: "chorrillos",
+        coordenadas: [-12.18359, -77.00028],
+        precio: 12,
+        tipo: "ensalada",
+        hierro: "no-hemo",
+        ingredientes: "pallares, cebolla roja, tomate, ají amarillo, perejil, orégano, limón, vinagre y aceite de oliva",
+        imagen: "platos/receta-fondo-6.png",
+        imagenAlt: "Imagen referencial de Ensalada de pallares",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Sanguchería Kenny's, Av. Guardia Civil Sur, Chorrillos, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 8:00 a. m. - 6:00 p. m.",
+        tipoEstablecimiento: "Sanguchería",
+        referenciaReal: "Sanguchería Kenny's, Av. Guardia Civil Sur",
+        tiempoObtencion: 5,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Chorrillos con ensalada de pallares. El marcador corresponde a Sanguchería Kenny's, Av. Guardia Civil Sur; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Pallares suaves y mantecosos mezclados con cebolla, tomate y ají amarillo, aderezados con limón, vinagre y aceite de oliva. El orégano y el perejil perfuman el aliño, mientras los tonos blancos de los pallares contrastan con el rojo del tomate y la textura crujiente de la cebolla.",
+        referenciasHierro: ["pallares"],
+        fuentePlato: "https://www.yanuq.com/buscador.asp?idreceta=830",
+        fuentePlatoNombre: "Yanuq · Ensalada de pallares",
+    },
+    {
+        id: "chorrillos-olla-campina",
+        nombre: "Rest. La Olla de la Campiña",
+        plato: "Tortilla de espinaca",
+        distritoId: "chorrillos",
+        coordenadas: [-12.18335, -76.99881],
+        precio: 10,
+        tipo: "tortilla",
+        hierro: "no-hemo",
+        ingredientes: "huevo, espinaca, cebolla, ajo, queso rallado y aceite",
+        imagen: "platos/receta-fondo-7.png",
+        imagenAlt: "Imagen referencial de Tortilla de espinaca",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: La Gocha Burguer, zona La Campiña, Chorrillos, Lima. Oferta del plato ilustrativa.",
+        horario: "Martes a domingo, 12:00 p. m. - 9:00 p. m.",
+        tipoEstablecimiento: "Hamburguesería",
+        referenciaReal: "La Gocha Burguer, zona La Campiña",
+        tiempoObtencion: 8,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Chorrillos con tortilla de espinaca. El marcador corresponde a La Gocha Burguer, zona La Campiña; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Tortilla de huevo con espinaca, cebolla y ajo salteados, y queso rallado que aporta un sabor suave y salado. La superficie queda dorada y el centro tierno, con hojas verdes repartidas entre el amarillo del huevo y pequeños bordes tostados de queso.",
+        referenciasHierro: ["huevo"],
+        fuentePlato: "https://cookpad.com/pe/recetas/15483339",
+        fuentePlatoNombre: "Cookpad · Tortilla de espinaca",
+    },
+    {
+        id: "chorrillos-cocina-costera",
+        nombre: "Rest. Cocina Costera",
+        plato: "Sudado de pescado",
+        distritoId: "chorrillos",
+        coordenadas: [-12.19507, -77.00183],
+        precio: 19,
+        tipo: "guiso",
+        hierro: "hemo",
+        ingredientes: "pescado jurel, cebolla roja, tomate, pimiento, ají amarillo, ajo, culantro, caldo de pescado y yuca cocida",
+        imagen: "platos/receta-fondo-4.webp",
+        imagenAlt: "Imagen referencial de Sudado de pescado",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: La Casita del Pescado Frito, Chorrillos, Chorrillos, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a domingo, 10:00 a. m. - 6:00 p. m.",
+        tipoEstablecimiento: "Restaurante marino",
+        referenciaReal: "La Casita del Pescado Frito, Chorrillos",
+        tiempoObtencion: 15,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Chorrillos con sudado de pescado. El marcador corresponde a La Casita del Pescado Frito, Chorrillos; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Jurel cocido en un caldo jugoso de tomate, cebolla, ajo y ají amarillo, perfumado con culantro. El pescado se separa en lascas tiernas entre tiras de pimiento de colores vivos; la yuca blanca y suave recoge la salsa rojiza y el sabor del fondo marino.",
+        referenciasHierro: ["jurel"],
+        fuentePlato: "https://cocineroperuano.com/recetas/sudado-de-pescado",
+        fuentePlatoNombre: "Cocinero Peruano · Sudado de pescado",
+    },
+    {
+        id: "ves-chispa-criolla",
+        nombre: "Rest. Chispa Criolla",
+        plato: "Olluco guisado con sangrecita",
+        distritoId: "villa-el-salvador",
+        coordenadas: [-12.19851, -76.93988],
+        precio: 13,
+        tipo: "guiso",
+        hierro: "hemo",
+        ingredientes: "olluco, sangrecita de pollo, cebolla, ajo, ají amarillo, perejil y aceite",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: La Chispa, Av. El Sol, Villa El Salvador, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 11:00 a. m. - 6:00 p. m.",
+        tipoEstablecimiento: "Restaurante",
+        referenciaReal: "La Chispa, Av. El Sol",
+        tiempoObtencion: 8,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa El Salvador con olluco guisado con sangrecita. El marcador corresponde a La Chispa, Av. El Sol; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Tiras de olluco cocidas en un aderezo de cebolla, ajo y ají amarillo, con sangrecita de textura fina. El olluco conserva un punto firme dentro del jugo espeso; sus tonos amarillos contrastan con la sangrecita oscura y el perejil verde que perfuma el plato.",
+        referenciasHierro: ["sangrecita"],
+        fuentePlato: "https://www.gob.pe/institucion/minsa/noticias/35712-preparaciones-ricas-nutritivas-y-balanceadas",
+        fuentePlatoNombre: "INS / Minsa · La Mejor Receta",
+    },
+    {
+        id: "ves-sazon-revolucion",
+        nombre: "Rest. Sazón de Villa",
+        plato: "Pepián de choclo con pollo",
+        distritoId: "villa-el-salvador",
+        coordenadas: [-12.21151, -76.93824],
+        precio: 11,
+        tipo: "guiso",
+        hierro: "hemo",
+        ingredientes: "choclo, pollo sin piel, cebolla, ajo, ají amarillo, culantro y aceite",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Pollería El Real Sabor, Villa El Salvador, Villa El Salvador, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a domingo, 11:00 a. m. - 9:00 p. m.",
+        tipoEstablecimiento: "Pollería",
+        referenciaReal: "Pollería El Real Sabor, Villa El Salvador",
+        tiempoObtencion: 10,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa El Salvador con pepián de choclo con pollo. El marcador corresponde a Pollería El Real Sabor, Villa El Salvador; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Crema espesa de choclo molido cocinada con cebolla, ajo y ají amarillo, acompañada de trozos tiernos de pollo. El dulzor del maíz se combina con el aroma del culantro, que deja pequeñas notas verdes sobre un pepián amarillo, suave y de textura ligeramente granulada.",
+        referenciasHierro: ["pollo"],
+        fuentePlato: "https://www.gob.pe/institucion/minsa/noticias/35712-preparaciones-ricas-nutritivas-y-balanceadas",
+        fuentePlatoNombre: "INS / Minsa · La Mejor Receta",
+    },
+    {
+        id: "ves-fogon-familiar",
+        nombre: "Rest. Fogón Familiar",
+        plato: "Arroz a la jardinera con sangrecita",
+        distritoId: "villa-el-salvador",
+        coordenadas: [-12.22554, -76.94027],
+        precio: 17,
+        tipo: "arroz",
+        hierro: "hemo",
+        ingredientes: "arroz, sangrecita de pollo, arvejas, zanahoria, pimiento, cebolla, ajo y aceite",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Pollería Lo de Juan, Av. José Carlos Mariátegui, Villa El Salvador, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a domingo, 12:00 p. m. - 10:00 p. m.",
+        tipoEstablecimiento: "Pollería",
+        referenciaReal: "Pollería Lo de Juan, Av. José Carlos Mariátegui",
+        tiempoObtencion: 12,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa El Salvador con arroz a la jardinera con sangrecita. El marcador corresponde a Pollería Lo de Juan, Av. José Carlos Mariátegui; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Arroz graneado con un aderezo de ajo y cebolla, arvejas, zanahoria y pimiento que aportan dulzor. Se acompaña de sangrecita de textura menuda y suave; los granos claros, las verduras de colores y los trozos oscuros forman un plato de contrastes visibles y sabor casero.",
+        referenciasHierro: ["sangrecita"],
+        fuentePlato: "https://www.gob.pe/institucion/minsa/noticias/35712-preparaciones-ricas-nutritivas-y-balanceadas",
+        fuentePlatoNombre: "INS / Minsa · La Mejor Receta",
+    },
+    {
+        id: "ves-granos-alameda",
+        nombre: "Rest. Granos de la Alameda",
+        plato: "Tacu tacu de quinua",
+        distritoId: "villa-el-salvador",
+        coordenadas: [-12.21103, -76.94518],
+        precio: 12,
+        tipo: "plancha",
+        hierro: "no-hemo",
+        ingredientes: "quinua, frejoles, cebolla, ajo, ají amarillo y aceite",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Amorino Tortas, Av. Juan Velasco Alvarado, Villa El Salvador, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 8:00 a. m. - 7:00 p. m.",
+        tipoEstablecimiento: "Cafetería",
+        referenciaReal: "Amorino Tortas, Av. Juan Velasco Alvarado",
+        tiempoObtencion: 5,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa El Salvador con tacu tacu de quinua. El marcador corresponde a Amorino Tortas, Av. Juan Velasco Alvarado; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Quinua y frejoles unidos con un aderezo de cebolla, ajo y ají amarillo, y dorados en sartén. Se forma una costra fina y tostada que guarda un centro cremoso, donde todavía se distinguen los pequeños granos de quinua y el sabor suave de los frejoles.",
+        referenciasHierro: ["quinua", "frejoles"],
+        fuentePlato: "https://www.gob.pe/institucion/minsa/noticias/34316-minsa-impulsa-consumode-quinua-a-base-de-novedosas-recetas",
+        fuentePlatoNombre: "INS / Minsa · Recetario de la quinua",
+    },
+    {
+        id: "vmt-sazon-miguel-iglesias",
+        nombre: "Rest. Sazón del Triunfo",
+        plato: "Quinua con pollo",
+        distritoId: "villa-maria-del-triunfo",
+        coordenadas: [-12.18502, -76.96043],
+        precio: 15,
+        tipo: "guiso",
+        hierro: "hemo",
+        ingredientes: "quinua, pollo sin piel, cebolla, ajo, ají amarillo, culantro, zanahoria y arvejas",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: El Pollo 108, Av. Miguel Iglesias, Villa María del Triunfo, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a domingo, 11:00 a. m. - 9:00 p. m.",
+        tipoEstablecimiento: "Restaurante de pollo",
+        referenciaReal: "El Pollo 108, Av. Miguel Iglesias",
+        tiempoObtencion: 10,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa María del Triunfo con quinua con pollo. El marcador corresponde a El Pollo 108, Av. Miguel Iglesias; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Quinua guisada con pollo en un aderezo de ajo, cebolla, ají amarillo y culantro. Los granos quedan húmedos y suaves alrededor de la carne tierna, con cubitos de zanahoria y arvejas que destacan en naranja y verde sobre el fondo cremoso del guiso.",
+        referenciasHierro: ["quinua", "pollo"],
+        fuentePlato: "https://www.gob.pe/institucion/minsa/noticias/34316-minsa-impulsa-consumode-quinua-a-base-de-novedosas-recetas",
+        fuentePlatoNombre: "INS / Minsa · Recetario de la quinua",
+    },
+    {
+        id: "vmt-menu-huascar",
+        nombre: "Rest. Menú Huáscar",
+        plato: "Sopa de quinua con pollo",
+        distritoId: "villa-maria-del-triunfo",
+        coordenadas: [-12.18029, -76.94529],
+        precio: 9,
+        tipo: "sopa",
+        hierro: "hemo",
+        ingredientes: "quinua, pollo sin piel, papa blanca, apio, nabo, poro, zanahoria, zapallo y orégano",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Fuente de Soda Palomino, Av. Elías Aguirre 201, Villa María del Triunfo, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 8:00 a. m. - 5:00 p. m.",
+        tipoEstablecimiento: "Fuente de soda",
+        referenciaReal: "Fuente de Soda Palomino, Av. Elías Aguirre 201",
+        tiempoObtencion: 5,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa María del Triunfo con sopa de quinua con pollo. El marcador corresponde a Fuente de Soda Palomino, Av. Elías Aguirre 201; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Caldo de pollo con quinua y verduras, perfumado con apio, poro y orégano. Los granos pequeños y las papas suaves acompañan al pollo tierno, mientras el zapallo y la zanahoria dan al caldo un tono dorado y un dulzor ligero que se aprecia en cada cucharada.",
+        referenciasHierro: ["quinua", "pollo"],
+        fuentePlato: "https://portal.insnsb.gob.pe/logistica/app2/1/FICHAS%20TECNICAS%20-%20DIETAS%20COMPLETAS%202026%20ULTIMO%20ENVIADO.pdf",
+        fuentePlatoNombre: "INSN San Borja · SND088-DC",
+    },
+    {
+        id: "vmt-granos-del-parque",
+        nombre: "Rest. Granos del Parque",
+        plato: "Cau cau de tarwi con mondongo",
+        distritoId: "villa-maria-del-triunfo",
+        coordenadas: [-12.19132, -76.96936],
+        precio: 10,
+        tipo: "guiso",
+        hierro: "hemo",
+        ingredientes: "tarwi, mondongo, arvejas, cebolla, ajo, ají amarillo, palillo, hierbabuena, vainitas, zanahoria, tomate y limón",
+        imagen: "platos/plato-ilustrativo.svg",
+        imagenAlt: "Ilustración de referencia de comida",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: Patio de comidas, zona Club Metropolitano Huayna Cápac, Villa María del Triunfo, Lima. Oferta del plato ilustrativa.",
+        horario: "Martes a domingo, 9:00 a. m. - 5:00 p. m.",
+        tipoEstablecimiento: "Patio de comidas",
+        referenciaReal: "Patio de comidas, zona Club Metropolitano Huayna Cápac",
+        tiempoObtencion: 8,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa María del Triunfo con cau cau de tarwi con mondongo. El marcador corresponde a Patio de comidas, zona Club Metropolitano Huayna Cápac; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Mondongo y tarwi en un aderezo amarillo de ajo, cebolla, ají y palillo, con el aroma fresco de la hierbabuena. El mondongo tierno y ligeramente elástico contrasta con el interior mantecoso del tarwi; las verduras con limón aportan colores vivos y un toque fresco al servir.",
+        referenciasHierro: ["tarwi", "mondongo"],
+        fuentePlato: "https://cdn.www.gob.pe/uploads/document/file/1304197/Segunda%20edici%C3%B3n%20del%20Recetario%20Andino.pdf",
+        fuentePlatoNombre: "Minam · Cau cau de tarwi",
+    },
+    {
+        id: "vmt-huerto-atocongo",
+        nombre: "Rest. Huerto Atocongo",
+        plato: "Arroz chaufa de pollo",
+        distritoId: "villa-maria-del-triunfo",
+        coordenadas: [-12.20571, -76.90701],
+        precio: 17,
+        tipo: "salteado",
+        hierro: "hemo",
+        ingredientes: "arroz, pechuga de pollo sin piel, huevo, cebolla china, kion, ajo, sillao y aceite",
+        imagen: "platos/receta-fondo-3.webp",
+        imagenAlt: "Imagen referencial de Arroz chaufa de pollo",
+        imagenPlatoTransparente: "",
+        imagenEstablecimiento: "",
+        direccion: "Referencia geográfica: La Real Bajada, Av. Atocongo, Villa María del Triunfo, Lima. Oferta del plato ilustrativa.",
+        horario: "Lunes a sábado, 8:00 a. m. - 6:00 p. m.",
+        tipoEstablecimiento: "Cafetería",
+        referenciaReal: "La Real Bajada, Av. Atocongo",
+        tiempoObtencion: 6,
+        fuenteTiempo: "Simulación académica",
+        descripcion: "Ficha académica de Villa María del Triunfo con arroz chaufa de pollo. El marcador corresponde a La Real Bajada, Av. Atocongo; el plato, precio, horario y tiempo de atención son ejemplos y deben confirmarse.",
+        descripcionPlato: "Arroz salteado a fuego vivo con pollo, ajo y kion, ligado con un toque de sillao. Los granos quedan sueltos y de tono tostado, entre trozos dorados de pollo, tiras amarillas de huevo y cebolla china verde, que aporta frescura y un ligero crujido.",
+        referenciasHierro: ["pollo", "huevo"],
+        fuentePlato: "https://www.tottus.com.pe/tottus-pe/content/recetas/arroz-chaufa",
+        fuentePlatoNombre: "Tottus · Arroz chaufa",
     },
 ];
 
-// Utilidades compartidas: valores faltantes no equivalen a cero.
 function normalizarTexto(valor) { return String(valor ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim(); }
 function numeroValido(n) { return typeof n === "number" && Number.isFinite(n) && n >= 0; }
 function coordenadasValidas(c) { return Array.isArray(c) && c.length === 2 && c.every(Number.isFinite) && Math.abs(c[0]) <= 90 && Math.abs(c[1]) <= 180; }
 function precioTexto(n) { return numeroValido(n) ? "S/ " + n + " (ref.)" : "No disponible"; }
 function fuentesHierro(item) {
-    // Clasificación orientativa de ingredientes, no cantidad de hierro del plato.
     const i = normalizarTexto(item?.ingredientes);
     const fuentes = [];
-    if (/\b(sangrecita|sangre|bazo|bofe|mondongo|res|corazon|higado|pollo|pescado|atun|anchoveta|choros|carne|cerdo|pavo)\b/.test(i)) fuentes.push("animal");
-    if (/\b(lentejas|garbanzos|frejoles|frijoles|pallares|habas|tarwi|espinaca|quinua|menestras)\b/.test(i)) fuentes.push("vegetal");
+    if (/\b(sangrecita|sangre|bazo|bofe|mondongo|res|corazon|higado|pollo|pescado|atun|anchoveta|choros|carne|cerdo|pavo|huevos?)\b/.test(i)) fuentes.push("animal");
+    if (/\b(lentejas|garbanzos|frejoles|frijoles|pallares|habas|tarwi|espinaca|quinua|canihua|champinones|menestras)\b/.test(i)) fuentes.push("vegetal");
     return fuentes;
 }
 const FUENTE_HIERRO = "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/";
@@ -508,8 +926,8 @@ window.addEventListener("scroll", function() {
         texto("detalle-tipo", local.tipoEstablecimiento || "Establecimiento de comida");
         texto("detalle-descripcion", local.descripcion || "Este local figura en nuestro catálogo con una opción de comida en " + distrito + ". Confirma su dirección, horario y disponibilidad antes de visitarlo.");
         texto("detalle-plato", local.plato);
-        texto("detalle-ingredientes", (local.ingredientes ? "Ingredientes de referencia: " + local.ingredientes : "Ingredientes no disponibles") + ". Porción del plato: " + (local.porcion || "No disponible") + ".");
-        texto("detalle-plato-descripcion", (local.descripcionPlato || "Información nutricional no disponible.") + " Hierro por porción: " + (numeroValido(local.hierroPorPorcion) && local.porcion && local.fuenteNutricional ? local.hierroPorPorcion + " mg por " + local.porcion + " (estimado)" : "No disponible") + ". Fuente específica: " + (local.fuenteNutricional || "pendiente de verificación") + ". No mide hierro absorbido.");
+        texto("detalle-ingredientes", local.ingredientes ? "Ingredientes: " + local.ingredientes : "");
+        texto("detalle-plato-descripcion", local.descripcionPlato || "");
         document.getElementById("detalle-plato").dataset.catalogoId = local.id;
         
         const imagen = document.getElementById("detalle-imagen");
@@ -517,7 +935,7 @@ window.addEventListener("scroll", function() {
         const franja = document.getElementById("detalle-franja-local");
         const contenedor = document.querySelector(".detalle-hero-imagen");
         imagen.src = local.imagenPlatoTransparente || local.imagen;
-        imagen.alt = local.plato;
+        imagen.alt = local.imagenAlt || local.plato;
         contenedor.classList.toggle(
             "sin-recorte",
             !local.imagenPlatoTransparente
@@ -568,9 +986,97 @@ window.addEventListener("scroll", function() {
     "use strict";
     const config = window.CONFIG_MAPA;
     const locales = window.ESTABLECIMIENTOS;
+    // INS, Tablas Peruanas de Composición de Alimentos, versión 2023.
+    // Cada registro corresponde a 100 g del alimento en el estado indicado.
+    // No representa el hierro total de una porción del restaurante.
+    const referenciasNutricionales = {
+        sangrecita: { alimento: "Sangre de pollo sancochada sin sal", hierro100g: 52, codigo: "F29", nodo: 1106 },
+        bazo: { alimento: "Bazo de res sancochado sin sal", hierro100g: 17.6, codigo: "F87", nodo: 1164 },
+        bofe: { alimento: "Bofe de res crudo", hierro100g: 6.5, codigo: "F42", nodo: 1119 },
+        corazon: { alimento: "Corazón de res crudo", hierro100g: 3.6, codigo: "F36", nodo: 1113 },
+        garbanzos: { alimento: "Garbanzo cocido", hierro100g: 1.9, codigo: "T43", nodo: 1679 },
+        lentejas: { alimento: "Lentejas chicas cocidas", hierro100g: 1.7, codigo: "T53", nodo: 1689 },
+        frejoles: { alimento: "Frejol bayo sancochado sin sal (variedad de referencia)", hierro100g: 3.19, codigo: "T63", nodo: 1699 },
+        quinua: { alimento: "Quinua cocida", hierro100g: 1.6, codigo: "A53", nodo: 477 },
+        higadoRes: { alimento: "Hígado de res frito en aceite vegetal, sin sal", hierro100g: 4.34, codigo: "F94", nodo: 1171 },
+        mondongo: { alimento: "Mondongo de res sancochado sin sal", hierro100g: 1.33, codigo: "F96", nodo: 1173 },
+        frejolesNegros: { alimento: "Frejol negro sancochado sin sal", hierro100g: 2.3, codigo: "T69", nodo: 1705 },
+        higadoPollo: { alimento: "Hígado de pollo sancochado sin sal", hierro100g: 13.86, codigo: "F125", nodo: 1202 },
+        tarwi: { alimento: "Tarwi o chocho cocido con cáscara", hierro100g: 1.4, codigo: "T37", nodo: 1673 },
+        pollo: { alimento: "Pechuga de pollo sin piel, sancochada sin sal", hierro100g: 0.5, codigo: "F82", nodo: 1159 },
+        choros: { alimento: "Choros crudos, parte comestible", hierro100g: 5.05, codigo: "E11", nodo: 985 },
+        habas: { alimento: "Habas frescas sin cáscara y sin vaina, antes de cocinar", hierro100g: 2, codigo: "T47", nodo: 1683 },
+        champinones: { alimento: "Champiñones frescos (hongos)", hierro100g: 0.32, codigo: "L9", nodo: 1751 },
+        pallares: { alimento: "Pallares cocidos con cáscara", hierro100g: 1.28, codigo: "T58", nodo: 1694 },
+        huevo: { alimento: "Huevo de gallina entero, crudo", hierro100g: 2.6, codigo: "J4", nodo: 1805 },
+        jurel: { alimento: "Jurel, pulpa con piel, sancochado sin sal", hierro100g: 1.85, codigo: "E98", nodo: 1072 }
+    };
+    const referenciasPorPlato = {
+        "buena-sazon": ["sangrecita"],
+        "el-encuentro": ["bazo"],
+        "tradicion-criolla": ["bofe"],
+        "don-luis": ["corazon"],
+        "casa-grano": ["garbanzos"],
+        "buen-guiso": ["lentejas"],
+        "olla-limena": ["frejoles", "quinua"],
+        "parrillita-lince": ["higadoRes"],
+        "sazon-lince": ["bazo"],
+        "quinua-saludable": ["quinua"],
+        "tradicion-brena": ["mondongo"],
+        "sangrecita-casa": ["sangrecita"],
+        "granos-oro": ["frejolesNegros"],
+        "bocados-barrio": ["bofe"],
+        "el-quinual": ["quinua", "lentejas"],
+        "fogon-victoriano": ["corazon"],
+        "sazon-mercado": ["higadoPollo"],
+        "olla-victoria": ["lentejas"],
+        "brasas-barrio": ["bofe"],
+        "cocina-natural": ["tarwi"]
+    };
+    function referenciasDelPlato(local) {
+        return (local.referenciasHierro || referenciasPorPlato[local.id] || [])
+            .map(clave => referenciasNutricionales[clave]);
+    }
+    function hierroDeReferencia(local) {
+        const bloque = nodo("div", "comparacion-nutricion");
+        const referencias = referenciasDelPlato(local);
+        if (!referencias.length) return "Sin referencia documentada para este plato";
+        referencias.forEach(referencia => {
+            const detalle = nodo("p");
+            detalle.append(
+                nodo("strong", "", referencia.hierro100g.toLocaleString("es-PE", { maximumFractionDigits: 2 }) + " mg de hierro"),
+                nodo("span", "", "Por 100 g de " + referencia.alimento.toLocaleLowerCase("es-PE"))
+            );
+            bloque.append(detalle);
+        });
+        return bloque;
+    }
+    function fuentesDeReferencia(local) {
+        const bloque = nodo("div", "comparacion-nutricion");
+        const referencias = referenciasDelPlato(local);
+        if (!referencias.length) return "Sin fuente específica registrada";
+        referencias.forEach(referencia => {
+            const detalle = nodo("p");
+            const enlace = nodo("a", "", "INS · TPCA 2023 · " + referencia.codigo);
+            enlace.href = "https://tablasperuanas.ins.gob.pe/node/" + referencia.nodo;
+            enlace.target = "_blank";
+            enlace.rel = "noopener noreferrer";
+            detalle.append(enlace, nodo("span", "", referencia.alimento));
+            bloque.append(detalle);
+        });
+        return bloque;
+    }
     // Datos fijos simulados solo para la demostración académica; no son tiempos reales.
     const tiemposDemo = [5, 10, 8, 12, 5, 5, 8, 15, 10, 12, 5, 8, 10, 15, 8, 5, 12, 10, 15, 8];
-    locales.forEach((local, i) => { local.tiempoObtencion = tiemposDemo[i % tiemposDemo.length]; local.fuenteTiempo = "Simulación académica"; });
+    locales.forEach((local, i) => {
+    if (!numeroValido(local.tiempoObtencion)) {
+        local.tiempoObtencion =
+            tiemposDemo[i % tiemposDemo.length];
+    }
+    if (!local.fuenteTiempo) {
+        local.fuenteTiempo = "Simulación académica";
+    }
+});
     const formulario = document.getElementById("filtros-mapa");
     const lista = document.getElementById("lista-establecimientos");
     const distrito = document.getElementById("distrito");
@@ -596,14 +1102,68 @@ window.addEventListener("scroll", function() {
     const comparador = document.createElement("button"); comparador.type="button"; comparador.className="mapa-ver mapa-accion-listado"; comparador.textContent="Comparar (0/2)";
     document.querySelector(".mapa-resultados-cabecera").after(comparador);
     const panelComparar = document.createElement("dialog"); panelComparar.className="recetas-dialogo"; panelComparar.setAttribute("aria-label","Comparación de platos"); document.body.append(panelComparar);
+    const avisoComparacion = nodo("dialog", "recetas-dialogo dialogo-limite-comparacion");
+    avisoComparacion.id = "mapa-limite-comparacion";
+    avisoComparacion.setAttribute("role", "alertdialog");
+    avisoComparacion.setAttribute("aria-labelledby", "mapa-limite-titulo");
+    avisoComparacion.setAttribute("aria-describedby", "mapa-limite-descripcion");
+    const iconoAviso = nodo("span", "comparacion-aviso-icono", "!");
+    iconoAviso.setAttribute("aria-hidden", "true");
+    const tituloAviso = nodo("h2", "", "Solo puedes comparar dos platos");
+    tituloAviso.id = "mapa-limite-titulo";
+    const descripcionAviso = nodo("p");
+    descripcionAviso.id = "mapa-limite-descripcion";
+    const cerrarAviso = nodo("button", "recetas-cerrar", "×");
+    cerrarAviso.type = "button";
+    cerrarAviso.setAttribute("aria-label", "Cerrar aviso de comparación");
+    const entendido = nodo("button", "registro-guardar", "Entendido");
+    entendido.type = "button";
+    cerrarAviso.addEventListener("click", () => avisoComparacion.close());
+    entendido.addEventListener("click", () => avisoComparacion.close());
+    avisoComparacion.append(cerrarAviso, iconoAviso, tituloAviso, descripcionAviso, entendido);
+    document.body.append(avisoComparacion);
+    let origenAviso = null;
+    avisoComparacion.addEventListener("close", () => {
+        if (origenAviso?.isConnected) origenAviso.focus({ preventScroll: true });
+    });
+    function mostrarLimiteComparacion(local, botonOrigen) {
+        origenAviso = botonOrigen;
+        descripcionAviso.textContent = `Ya tienes dos platos seleccionados. Para añadir «${local.plato}», quita primero uno de la comparación usando «Quitar de comparación».`;
+        if (!avisoComparacion.open) avisoComparacion.showModal();
+        entendido.focus();
+    }
     comparador.addEventListener("click",()=>{
         panelComparar.replaceChildren(); const titulo = nodo("h2","","Comparar alternativas"); panelComparar.append(titulo);
         const elegidos = resultadosActuales.filter(x=>comparados.has(x.id));
         if (elegidos.length !== 2) panelComparar.append(nodo("p","","Selecciona dos platos distintos de la lista para comparar."));
         else {
-            const tabla=nodo("table","comparacion-allsumaq"); const cab=nodo("tr"); cab.append(nodo("th","","Dato")); elegidos.forEach(x=>{const th=nodo("th","",x.plato);const img=nodo("img","comparacion-foto");img.src=x.imagen;img.alt="Imagen referencial de "+x.plato;th.prepend(img);cab.append(th);});tabla.append(cab);
-            const filas=[ ["Establecimiento", x=>x.nombre], ["Precio referencial",x=>precioTexto(x.precio)], ["Distancia en línea recta",x=>distanciaTexto(x.distancia)], ["Fuente de hierro",x=>fuentesHierro(x).join(" y ")||"No disponible"], ["Atención simulada",x=>numeroValido(x.tiempoObtencion)?x.tiempoObtencion+" min (demo)":"No disponible"], ["Hierro por porción",x=>numeroValido(x.hierroPorPorcion)&&x.porcion&&x.fuenteNutricional?x.hierroPorPorcion+" mg / "+x.porcion:"No disponible"], ["Fuente nutricional específica",x=>x.fuenteNutricional||"Pendiente de verificación"] ];
-            filas.forEach(([titulo,valor])=>{const fila=nodo("tr");fila.append(nodo("th","",titulo));elegidos.forEach(x=>fila.append(nodo("td","",valor(x))));tabla.append(fila);});tabla.querySelectorAll("tr:first-child th").forEach(th=>th.scope="col"); tabla.querySelectorAll("tr:not(:first-child) th").forEach(th=>th.scope="row"); panelComparar.append(tabla,nodo("p","","Imágenes, precios y tiempos de atención referenciales para la demostración académica. Los nutrientes no documentados se indican como no disponibles."));
+            const tabla=nodo("table","comparacion-allsumaq"); const cab=nodo("tr"); cab.append(nodo("th","","Dato")); elegidos.forEach(x=>{const th=nodo("th","",x.plato);const img=nodo("img","comparacion-foto");img.src=x.imagen;img.alt=x.imagenAlt||"Imagen referencial de "+x.plato;th.prepend(img);cab.append(th);});tabla.append(cab);
+            const filas = [
+                ["Establecimiento", x => x.nombre],
+                ["Precio referencial", x => precioTexto(x.precio)],
+                ["Distancia en línea recta", x => distanciaTexto(x.distancia)],
+                ["Fuente de hierro", x => fuentesHierro(x).join(" y ") || "No disponible"],
+                ["Atención simulada", x => numeroValido(x.tiempoObtencion) ? x.tiempoObtencion + " min (demo)" : "No disponible"],
+                ["Hierro de referencia (100 g de ingrediente)", hierroDeReferencia],
+                ["Fuente nutricional específica", fuentesDeReferencia]
+            ];
+            filas.forEach(([titulo, valor]) => {
+                const fila = nodo("tr");
+                fila.append(nodo("th", "", titulo));
+                elegidos.forEach(local => {
+                    const celda = nodo("td");
+                    celda.append(valor(local));
+                    fila.append(celda);
+                });
+                tabla.append(fila);
+            });
+            tabla.querySelectorAll("tr:first-child th").forEach(th => th.scope = "col");
+            tabla.querySelectorAll("tr:not(:first-child) th").forEach(th => th.scope = "row");
+            panelComparar.append(
+                tabla,
+                nodo("p", "comparacion-nota-nutricional", "El hierro corresponde a 100 g de cada ingrediente indicado, en el estado descrito (crudo, cocido o frito). En platos con dos referencias, cada valor se consulta por separado. El total de la porción servida depende de las cantidades, guarniciones y preparación del local."),
+                nodo("p", "", "Imágenes, precios y tiempos de atención referenciales para la demostración académica.")
+            );
         }
         const cerrar = nodo("button", "recetas-cerrar", "×");
         cerrar.type = "button";
@@ -702,7 +1262,7 @@ window.addEventListener("scroll", function() {
         tarjeta.dataset.id = local.id;
         const imagen = nodo("img", "mapa-local-imagen");
         imagen.src = local.imagen;
-        imagen.alt = local.plato;
+        imagen.alt = local.imagenAlt || local.plato;
         imagen.loading = "lazy";
         tarjeta.append(imagen);
         const contenido = nodo("div", "mapa-local-contenido");
@@ -750,7 +1310,17 @@ window.addEventListener("scroll", function() {
             });
         });
         const elegir = nodo("button","mapa-ver mapa-accion-comparar",comparados.has(local.id)?"Quitar de comparación":"Comparar"); elegir.type="button"; elegir.setAttribute("aria-pressed",String(comparados.has(local.id)));
-        elegir.addEventListener("click",()=>{ if(comparados.has(local.id)) comparados.delete(local.id); else if(comparados.size<2) comparados.add(local.id); else {alert("Selecciona solo dos platos. Quita uno antes de añadir otro.");return;} elegir.textContent=comparados.has(local.id)?"Quitar de comparación":"Comparar"; elegir.setAttribute("aria-pressed",String(comparados.has(local.id))); actualizarComparados(); });
+        elegir.addEventListener("click", () => {
+            if (comparados.has(local.id)) comparados.delete(local.id);
+            else if (comparados.size < 2) comparados.add(local.id);
+            else {
+                mostrarLimiteComparacion(local, elegir);
+                return;
+            }
+            elegir.textContent = comparados.has(local.id) ? "Quitar de comparación" : "Comparar";
+            elegir.setAttribute("aria-pressed", String(comparados.has(local.id)));
+            actualizarComparados();
+        });
         const fav = nodo("button","mapa-ver mapa-accion-favorito",""); fav.type="button"; fav.dataset.favoritoLocal=local.id;
         function estadoFav() { let ids=[];try{ids=JSON.parse(localStorage.getItem("establecimientosGuardadosAllsumaq")||"[]");}catch(_){} actualizarBotonFavorito(fav, Array.isArray(ids)&&ids.includes(local.id), local.nombre); }
         estadoFav(); fav.onclick=()=>{try{let ids=JSON.parse(localStorage.getItem("establecimientosGuardadosAllsumaq")||"[]");if(!Array.isArray(ids))ids=[];ids=ids.includes(local.id)?ids.filter(x=>x!==local.id):[...new Set([...ids,local.id])];localStorage.setItem("establecimientosGuardadosAllsumaq",JSON.stringify(ids));estadoFav();document.dispatchEvent(new Event("allsumaq:favoritos"));}catch(_){mensaje("No se pudo guardar el favorito.");}};
@@ -944,7 +1514,7 @@ const recetas = [
         tipo: "Vegetariana",
         hierro: "no-hemo",
         ingredientes: "Habas frescas, choclo, queso fresco, tomate, cebolla roja, aceitunas negras, rocoto, perejil, limón, vinagre, aceite, orégano, sal y pimienta.",
-        pasos: "1. Cocina las habas y el choclo hasta que estén tiernos. 2. Corta el tomate, la cebolla, el rocoto, el queso y las aceitunas. 3. Mezcla los vegetales con las habas y el choclo. 4. Prepara un aliño de limón, vinagre, aceite, orégano, sal y pimienta. 5. Incorpora el aliño y sirve fresco.",
+        pasos: "1. Retirar las habas de sus vainas y cocinarlas en una olla con agua hirviendo y una pizca de sal durante 8 a 10 minutos, hasta que estén tiernas, pero mantengan su forma. Escurrir y dejar enfriar. Si tienen una cáscara exterior gruesa, retirarla para obtener una textura más suave. 2. Cocinar el choclo desgranado en otra olla con agua y una pizca de sal durante 10 a 15 minutos, hasta que los granos estén tiernos. Escurrir, dejar enfriar y reservar junto con las habas. 3. Lavar los tomates y cortarlos en cubos pequeños, retirando las semillas si se desea evitar el exceso de líquido. Cortar la cebolla roja en cuadraditos o en pluma fina y, para suavizar su sabor, dejarla reposar unos minutos en agua fría y escurrirla. Retirar las semillas y venas del rocoto y picarlo finamente, conservando algunas venas si se desea un sabor más picante. 4. Cortar el queso fresco en cubos medianos, retirar las pepas de las aceitunas negras y cortarlas en rodajas o trozos pequeños. En un recipiente aparte, preparar el aliño mezclando el jugo de limón, el vinagre tinto, el aceite, el orégano, la sal y la pimienta hasta integrar todos los ingredientes. 5. Colocar en un recipiente amplio las habas, el choclo, los tomates, la cebolla, el rocoto, las aceitunas y el perejil picado. Agregar el aliño y mezclar suavemente. Finalmente, incorporar los cubos de queso fresco y remover con cuidado para evitar que se deshagan. 6. Colocar hojas de lechuga en una fuente o en platos individuales y servir encima la preparación. Decorar opcionalmente con rodajas adicionales de aceituna y perejil picado. Servir fresco como entrada o acompañamiento.",
         resumen: "Ensalada tradicional de Arequipa con habas, choclo y queso fresco.",
         enlace: "https://www.infobae.com/peru/2026/11/18/receta-de-solterito-de-queso-arequipeno/"
     },
@@ -957,28 +1527,7 @@ const recetas = [
         tipo: "Saludable",
         hierro: "hemo",
         ingredientes: "Choros frescos, cebolla roja, rocoto, perejil, tomate, choclo cocido, limón, aceite, sal y pimienta.",
-        pasos: "1. Limpia los choros y retira las barbas. 2. Cocínalos en agua hirviendo hasta que se abran; descarta los que no se abran. 3. Pica la cebolla, el rocoto, el tomate y el perejil. 4. Mezcla con el choclo cocido, limón, aceite y condimentos. 5. Coloca el preparado sobre los choros cocidos y sirve.",
-        resumen: "Entrada marina del Callao con choros cocidos y salsa criolla fresca.",
-        idealPara: "Personas que buscan una entrada marina con proteínas.",
-        momento: "Almuerzo o entrada.",
-        galeria: [
-            {
-                nombre: "Choros",
-                imagen: "ingredientes/choros.png"
-            },
-            {
-                nombre: "Cebolla roja",
-                imagen: "ingredientes/cebolla.png"
-            },
-            {
-                nombre: "Tomate",
-                imagen: "ingredientes/tomates.png"
-            },
-            {
-                nombre: "Choclo",
-                imagen: "ingredientes/choclos.png"
-            }
-        ],
+        pasos: "1. Lava los choros uno a uno, escobillando bien sus valvas. 2. Cocina los choros en una olla con agua y ramas de apio (opcional). Retíralos a medida que se abran, desecha los que permanezcan cerrados y deja enfriar. 3. Separa las valvas, retira la parte comestible de cada choro y elimina los filamentos verdes. Reserva las valvas y los choros limpios. 4. Prepara la chalaquita mezclando la cebolla, el tomate, el choclo, el rocoto y el culantro al gusto. Sazona con sal y jugo de limón. 5. Coloca cada choro en una valva y cúbrelo con la chalaquita. 6. Sirve fresco como entrada o piqueo.",
         enlace: "https://www.infobae.com/peru/2026/03/15/choritos-a-la-chalaca-receta-de-la-deliciosa-entrada-peruana/"
     },
     {
@@ -990,7 +1539,7 @@ const recetas = [
         tipo: "Tradicional",
         hierro: "hemo",
         ingredientes: "Arroz blanco previamente cocido, pechuga de pollo, huevos, cebolla china, kion, ajo, sillao, aceite vegetal, aceite de ajonjolí, sal y pimienta.",
-        pasos: "1. Prepara una tortilla con los huevos y córtala en tiras. 2. Corta el pollo en cubos y cocínalo completamente en una sartén caliente. 3. Sofríe el ajo y el kion. 4. Agrega el arroz cocido y saltea a fuego alto. 5. Incorpora el pollo, el sillao, el huevo y la cebolla china. 6. Mezcla y sirve caliente.",
+        pasos: "1. Calienta una cucharada de aceite en un wok o sartén grande y prepara una tortilla delgada con los huevos batidos. Retira, corta en tiras y reserva. 2. Añade el resto del aceite y saltea el pollo sazonado con sal y pimienta hasta que esté bien cocido. Retira y reserva. 3. Incorpora el ajo y el kion, saltea durante unos segundos. 4. Agrega el arroz cocido y saltea a fuego alto, separando los granos. Añade el pollo y el sillao, y mezcla bien. 5. Incorpora la tortilla en tiras, la cebollita china y unas gotas de aceite de ajonjolí. 6. Saltea todos los ingredientes durante dos minutos más y sirve inmediatamente.",
         resumen: "Clásico de la cocina chifa peruana con pollo, arroz y huevo.",
         enlace: "https://www.tottus.com.pe/tottus-pe/content/recetas/arroz-chaufa"
     },
@@ -1003,7 +1552,7 @@ const recetas = [
         tipo: "Tradicional",
         hierro: "hemo",
         ingredientes: "Medallones de pescado, cebolla roja, tomate, pimiento, ají amarillo, ajo, culantro, caldo de pescado, chicha de jora, aceite, sal y pimienta.",
-        pasos: "1. Sazona los medallones de pescado. 2. Sofríe el ajo y el ají amarillo en una olla. 3. Agrega parte de la cebolla, el tomate y el pimiento. 4. Coloca el pescado sobre los vegetales. 5. Añade el caldo, la chicha de jora y el culantro. 6. Tapa y cocina aproximadamente 15 minutos o hasta que el pescado esté completamente cocido. 7. Sirve caliente.",
+        pasos: "1. Sazona los medallones de pescado con sal y pimienta. 2. Calienta el aceite en una olla, sofríe el ajo brevemente y añade el ají amarillo molido y la sal. Cocina durante unos minutos. 3. Incorpora la mitad de las tiras de cebolla, tomate, pimiento y ají amarillo. Mezcla y vierte la chicha de jora. 4. Coloca los medallones de pescado sobre la base de vegetales y cubre con el resto de las verduras. Añade el culantro picado y el caldo de pescado, mezclando con cuidado. 5. Tapa la olla y cocina durante 15 minutos o hasta que el pescado esté bien cocido. 6. Sirve decorado con culantro picado y acompaña con yuca cocida.",
         resumen: "Preparación costera de pescado cocido en sus jugos con verduras.",
         enlace: "https://cocineroperuano.com/recetas/sudado-de-pescado"
     },
@@ -1016,8 +1565,7 @@ const recetas = [
         tipo: "Tradicional",
         hierro: "hemo",
         ingredientes: "Papa amarilla, atún en conserva, ají amarillo, limón, aceite vegetal, mayonesa, palta, huevo sancochado, choclo cocido, aceitunas, tomate, sal y pimienta.",
-        pasos: "1. Sancocha las papas y aplástalas hasta formar un puré. 2. Mezcla la papa con ají amarillo, limón, aceite y sal. 3. Combina el atún escurrido con mayonesa. 4. Coloca una capa de papa en un molde, seguida de atún y palta. 5. Cubre con otra capa de papa. 6. Decora con huevo, aceitunas y tomate. Refrigera si deseas servirla fría.",
-        resumen: "Entrada limeña de papa amarilla rellena de atún y palta.",
+        pasos: "1. Corta los ajíes por la mitad a lo largo, retira las venas y semillas, y cocina en agua hirviendo. Retira la piel y licúa con una o dos cucharadas de agua hasta obtener una crema. Reserva. 2. Cocina las papas enteras y sin pelar en agua hirviendo durante 20 minutos o hasta que estén suaves. Escurre, pela mientras estén calientes y aplasta con un prensapapas. 3. Mezcla las papas con el ají amarillo molido, el aceite vegetal, el jugo de limón y la sal al gusto hasta obtener una masa bien sazonada. 4. Mezcla el atún escurrido con la mayonesa y corta la palta en tajadas. 5. Coloca en un molde aceitado o aro de pastelería una capa de masa de papa, una de atún con mayonesa, las tajadas de palta sazonadas con sal y pimienta, y otra capa de masa de papa. Refrigera. 6. Decora con huevos duros cortados en cuatro, aceitunas negras, perejil, cubitos de tomate y choclo cocido. Sirve frío.",
         enlace: "https://perudelicias.com/causa/"
     },
     {
@@ -1029,10 +1577,11 @@ const recetas = [
         tipo: "Vegetariana",
         hierro: "no-hemo",
         ingredientes: "Pallares cocidos, tomate, cebolla roja, ají amarillo, lechuga, perejil, orégano, limón, aceite vegetal, sal y pimienta.",
-        pasos: "1. Utiliza pallares previamente cocidos y déjalos enfriar. 2. Condiméntalos con aceite, orégano, sal y pimienta. 3. Corta el tomate, la cebolla y el ají amarillo. 4. Prepara una salsa criolla con cebolla, ají, perejil y limón. 5. Mezcla los pallares con el tomate y la salsa criolla. 6. Sirve sobre hojas de lechuga.",
+        pasos: "1. Retira los pallares frescos de sus vainas y lávalos bien. No es necesario remojarlos previamente. 2. Cocina los pallares en una olla con agua y hojas de laurel durante 15 a 20 minutos. Verifica su cocción a partir de los 10 minutos para evitar que se deshagan. Escurre y deja enfriar. 3. Corta el tomate, la cebolla, el queso y las aceitunas, y pica finamente el perejil. 4. Mezcla los pallares con el tomate y la cebolla. Sazona con jugo de limón, sal, pimienta y vinagre blanco. 5. Incorpora el queso, las aceitunas y el perejil picado. Añade un chorrito de aceite, mezcla suavemente y rectifica la sazón. 6. Deja reposar durante 5 minutos y sirve fresco.",
         resumen: "Ensalada peruana de legumbres con vegetales y aliño cítrico.",
         enlace: "https://comidasperuanas.net/ensalada-de-pallares/"
     },
+    //Ya está
     {
         id: "tortilla-espinaca",
         nombre: "Tortilla de espinaca",
@@ -1042,7 +1591,7 @@ const recetas = [
         tipo: "Vegetariana",
         hierro: "no-hemo",
         ingredientes: "Huevos, hojas de espinaca, queso rallado, harina de quinua opcional, aceite vegetal, sal y pimienta.",
-        pasos: "1. Lava y corta las hojas de espinaca. 2. Licúa o bate los huevos con la espinaca, sal y pimienta. 3. Agrega un poco de harina de quinua si deseas mayor consistencia. 4. Vierte la mezcla en una sartén con poco aceite. 5. Cocina a fuego medio, incorpora queso rallado y dobla la tortilla. 6. Retira cuando esté completamente cocida.",
+        pasos: "1. Lavar muy bien toda la verdura, picarla en pequeñas porciones, llevarla a cocción y reservar hasta que se enfríe. 2. Picar finamente la cebolla y un diente de ajo. Saltear ambos en una sartén con un poco de aceite y reservar. 3. Batir dos huevos con ayuda de un tenedor, incorporando una cucharadita de sal y una pizca de pimienta. 4. En un recipiente, mezclar la espinaca ya fría con la cebolla y el ajo salteados. Añadir el queso rallado y los huevos batidos, e integrar bien todos los ingredientes. 5. Calentar una sartén con un poco de aceite en la base. Una vez caliente, verter toda la preparación y cocinar durante 5 minutos a fuego medio. 6. Cuando los bordes comiencen a desprenderse, colocar un plato sobre la sartén para voltear la tortilla. Cocinar durante 5 minutos más por el otro lado.",
         resumen: "Desayuno o cena sencilla con espinaca, huevo y queso.",
         enlace: "https://cookpad.com/pe/recetas/15483339"
     },
@@ -1055,7 +1604,7 @@ const recetas = [
         tipo: "Vegetariana",
         hierro: "no-hemo",
         ingredientes: "Champiñones frescos, limón, cebolla roja, ají limo, ajo, culantro, camote cocido, choclo cocido, lechuga, sal y pimienta.",
-        pasos: "1. Limpia los champiñones y córtalos en láminas. 2. Corta la cebolla en pluma y colócala unos minutos en agua fría. 3. Mezcla los champiñones con sal, limón y ají limo. 4. Añade ajo, pimienta y culantro. 5. Deja reposar entre 5 y 8 minutos. 6. Sirve con camote, choclo y lechuga previamente preparados.",
+        pasos: "1. Limpia los champiñones con un paño húmedo o papel de cocina, evitando lavarlos directamente con agua para conservar su textura. 2. Corta los champiñones en láminas delgadas o en cuartos, procurando que tengan un grosor uniforme. 3. Coloca la cebolla en un recipiente con agua fría y sal durante 10 minutos. Escurre bien para reducir su intensidad y mantenerla crocante. 4. Coloca los champiñones en un recipiente amplio, añade sal e incorpora poco a poco el jugo de limón hasta cubrirlos. Mezcla suavemente. 5. Agrega la cebolla, el ají picado, el ajo rallado (opcional), la pimienta y el culantro. Mezcla, deja reposar entre 5 y 8 minutos y rectifica la sazón con sal o limón. 6. Sirve inmediatamente acompañado de camote, choclo, canchita serrana y lechuga.",
         resumen: "Versión vegetariana del ceviche peruano con champiñones y limón.",
         enlace: "https://recetascocinaperuana.com/ceviche-de-champinones/"
     }
@@ -2273,4 +2822,167 @@ const recetas = [
     const salto=document.createElement('a'); salto.className='salto-contenido'; salto.href='#contenido-principal'; salto.textContent='Saltar al contenido';
     const main=document.querySelector('main'); main.id='contenido-principal'; main.tabIndex=-1; document.body.prepend(salto);
     salto.addEventListener('click',e=>{e.preventDefault();main.focus();});
+})();
+
+// Descarga de recetas en PDF.
+(function () {
+    "use strict";
+
+    const boton = document.getElementById("ficha-receta-pdf");
+    if (!boton) return;
+
+    // PDF de texto local: no requiere conexión ni servicios externos.
+    function crearPdf(receta) {
+        const ancho = 595.28, alto = 841.89, margen = 48;
+        const anchoTexto = ancho - margen * 2;
+        const contexto = document.createElement("canvas").getContext("2d");
+        const paginas = [[]];
+        let y = alto - margen;
+        const texto = id => document.getElementById(id).textContent.trim();
+        const lista = id => Array.from(document.getElementById(id).children, li => li.textContent.trim());
+
+        // Helvetica con WinAnsi conserva las tildes, la ñ y la puntuación española.
+        // Escapar como ASCII mantiene correctos los offsets y longitudes del PDF.
+        function literal(valor) {
+            const especiales = { "€": 128, "‘": 145, "’": 146, "“": 147, "”": 148, "•": 149, "–": 150, "—": 151, "…": 133 };
+            return Array.from(String(valor).normalize("NFC"), caracter => {
+                const codigo = especiales[caracter] || caracter.codePointAt(0);
+                if (codigo > 255) return "?";
+                if (codigo < 32 || codigo > 126 || "\\()".includes(caracter)) {
+                    return "\\" + codigo.toString(8).padStart(3, "0");
+                }
+                return caracter;
+            }).join("");
+        }
+
+        function escribir(linea, x, posicionY, tamano, negrita, color) {
+            paginas[paginas.length - 1].push(
+                `BT /${negrita ? "F2" : "F1"} ${tamano} Tf ${color} rg 1 0 0 1 ${x} ${posicionY.toFixed(2)} Tm (${literal(linea)}) Tj ET\n`
+            );
+        }
+
+        function nuevaPagina() {
+            paginas.push([]);
+            y = alto - margen;
+            escribir("ALLSUMAQ · " + receta.nombre, margen, y, 9, true, "0.28 0.42 0.44");
+            y -= 28;
+        }
+
+        function lineas(valor, tamano, negrita) {
+            contexto.font = `${negrita ? "bold " : ""}${tamano}px Arial`;
+            const resultado = [];
+            let linea = "";
+            // Un pequeño margen compensa diferencias entre Arial y Helvetica.
+            for (const palabra of String(valor).trim().split(/\s+/)) {
+                const propuesta = linea ? linea + " " + palabra : palabra;
+                if (linea && contexto.measureText(propuesta).width > anchoTexto - 8) {
+                    resultado.push(linea);
+                    linea = "";
+                }
+                // También permite partir enlaces u otras palabras muy largas.
+                for (const caracter of (linea ? " " : "") + palabra) {
+                    if (contexto.measureText(linea + caracter).width > anchoTexto - 8) {
+                        resultado.push(linea);
+                        linea = "";
+                    }
+                    linea += caracter;
+                }
+            }
+            if (linea) resultado.push(linea);
+            return resultado;
+        }
+
+        function parrafo(valor, tamano = 11, negrita = false, color = "0.18 0.22 0.23") {
+            if (!valor) return;
+            const renglones = lineas(valor, tamano, negrita);
+            const interlineado = tamano * 1.45;
+            const espacio = renglones.length * interlineado + 7;
+            // Evita dividir ingredientes y pasos que caben en una página nueva.
+            if (y - espacio < margen + 20 && espacio < alto - margen * 2 - 48) nuevaPagina();
+            for (const renglon of renglones) {
+                if (y < margen + 20) nuevaPagina();
+                escribir(renglon, margen, y, tamano, negrita, color);
+                y -= interlineado;
+            }
+            y -= 7;
+        }
+
+        function seccion(titulo) {
+            if (y < margen + 95) nuevaPagina();
+            y -= 7;
+            parrafo(titulo, 14, true, "0.28 0.42 0.44");
+        }
+
+        parrafo("ALLSUMAQ · RECETA", 10, true, "0.28 0.42 0.44");
+        parrafo(receta.nombre, 23, true);
+        parrafo(receta.resumen);
+        parrafo(`Tiempo: ${texto("ficha-receta-tiempo")} · Porciones: ${texto("ficha-receta-porciones")} · Dificultad: ${texto("ficha-receta-dificultad")}`, 10);
+        parrafo(`Costo estimado: ${texto("ficha-receta-costo")}`, 10);
+
+        seccion("Ingredientes");
+        lista("ficha-receta-ingredientes").forEach(ingrediente => parrafo("• " + ingrediente));
+        seccion("Preparación");
+        lista("ficha-receta-pasos").forEach((paso, indice) => parrafo(`${indice + 1}. ${paso}`));
+        seccion("Tips de cocinero");
+        lista("ficha-receta-consejos").forEach(consejo => parrafo("• " + consejo));
+        seccion("Información de la receta");
+        parrafo("Aporte nutricional: " + texto("ficha-receta-nutricion"), 10);
+        parrafo("Ideal para: " + texto("ficha-receta-ideal"), 10);
+        parrafo("Momento recomendado: " + texto("ficha-receta-momento"), 10);
+        parrafo(document.querySelector(".ficha-info-panel .ficha-receta-nota").textContent.trim(), 9);
+        if (receta.enlace) {
+            seccion("Fuente de la receta");
+            parrafo(receta.enlace, 9);
+        }
+
+        // Objetos y tabla de referencias para un PDF A4 con texto seleccionable.
+        const objetos = [
+            "<< /Type /Catalog /Pages 2 0 R >>",
+            "",
+            "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+            "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>"
+        ];
+        const referencias = [];
+        paginas.forEach((contenido, indice) => {
+            const numeroPagina = objetos.length + 1;
+            referencias.push(`${numeroPagina} 0 R`);
+            const pie = `BT /F1 9 Tf 0.4 0.4 0.4 rg 1 0 0 1 ${margen} 30 Tm (Allsumaq - ${indice + 1} / ${paginas.length}) Tj ET\n`;
+            const flujo = contenido.join("") + pie;
+            objetos.push(
+                `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${ancho} ${alto}] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${numeroPagina + 1} 0 R >>`,
+                `<< /Length ${flujo.length} >>\nstream\n${flujo}endstream`
+            );
+        });
+        objetos[1] = `<< /Type /Pages /Kids [${referencias.join(" ")}] /Count ${paginas.length} >>`;
+        let documento = "%PDF-1.4\n";
+        const offsets = [0];
+        objetos.forEach((objeto, indice) => {
+            offsets.push(documento.length);
+            documento += `${indice + 1} 0 obj\n${objeto}\nendobj\n`;
+        });
+        const inicioTabla = documento.length;
+        documento += `xref\n0 ${offsets.length}\n0000000000 65535 f \n`;
+        documento += offsets.slice(1).map(offset => `${String(offset).padStart(10, "0")} 00000 n \n`).join("");
+        documento += `trailer\n<< /Size ${offsets.length} /Root 1 0 R >>\nstartxref\n${inicioTabla}\n%%EOF\n`;
+        return new Blob([documento], { type: "application/pdf" });
+    }
+
+    boton.addEventListener("click", function () {
+        const receta = window.AllsumaqRecetas?.actual();
+        if (!receta) return;
+        try {
+            const archivo = crearPdf(receta);
+            const url = URL.createObjectURL(archivo);
+            const enlace = document.createElement("a");
+            enlace.href = url;
+            enlace.download = `allsumaq-${receta.id}.pdf`;
+            document.body.appendChild(enlace);
+            enlace.click();
+            enlace.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 60000);
+        } catch (error) {
+            console.error("No se pudo generar el PDF de la receta.", error);
+            alert("No se pudo descargar el PDF. Vuelve a intentarlo.");
+        }
+    });
 })();

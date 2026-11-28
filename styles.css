@@ -2521,10 +2521,10 @@ img.registro-alimento-imagen {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 17px;
-  margin: 20px 0 23px;
+  margin: 20px 0 28px;
 }
 .detalle-bloque {
-  padding: 8px 23px 6px 23px;
+  padding: 20px 24px 28px;
   border-radius: 25px;
   min-height: 180px;
 }
@@ -2556,7 +2556,7 @@ img.registro-alimento-imagen {
   color: #36586b;
   font-size: 15px;
   line-height: 1.55;
-  margin: 1px 0 0 76px;
+  margin: 12px 0 0 76px;
 }
 .detalle-acciones {
   display: flex;
@@ -3190,7 +3190,8 @@ span.recetas-beneficio-icono {
   justify-content: center;
   gap: 8px;
 }
-#ficha-receta-guardar-icono {
+#ficha-receta-guardar-icono,
+#ficha-receta-pdf-icono {
   width: 18px;
   height: 18px;
   object-fit: contain;
@@ -4056,6 +4057,41 @@ div.receta-info-contenido {
 }
 .comparacion-allsumaq th {
   color: #176669;
+}
+.comparacion-nutricion p {
+  margin: 0 0 12px;
+  font-size: inherit;
+  line-height: 1.5;
+}
+.comparacion-nutricion p:last-child {
+  margin-bottom: 0;
+}
+.comparacion-nutricion span {
+  display: block;
+  margin-top: 4px;
+}
+.comparacion-nota-nutricional {
+  padding: 12px;
+  border-radius: 12px;
+  background: #edf4e7;
+}
+.comparacion-aviso-icono {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: #fff0d7;
+  color: #925b16;
+  font-size: 28px;
+  font-weight: bold;
+}
+.dialogo-limite-comparacion h2 {
+  margin: 0 0 12px;
+}
+.dialogo-limite-comparacion .registro-guardar {
+  margin-top: 22px;
 }
 .encabezado .logo[role="button"] {
   cursor: pointer;

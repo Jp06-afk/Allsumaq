@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Ilustración de referencia de comida</title>
+  <desc id="descripcion">Plato ilustrado con vegetales, granos y una porción de proteína. No es una fotografía del plato ofrecido.</desc>
+  <rect width="640" height="440" rx="28" fill="#f4f1e8"/>
+  <ellipse cx="320" cy="250" rx="185" ry="130" fill="#d8dfd1"/>
+  <circle cx="320" cy="216" r="150" fill="#fff"/>
+  <circle cx="320" cy="216" r="124" fill="#f7f8f2" stroke="#e4e9de" stroke-width="3"/>
+  <path d="M222 208c-37-24-30-59-7-69 14-7 25 5 30 16 0-34 32-45 49-27 13 15 8 34-3 47 29-8 52 11 44 32-8 21-34 27-55 18-15 28-48 36-60 15-6-12-4-22 2-32" fill="#81a96b"/>
+  <path d="m242 173 30 55m-41-16 39 16 18-42" fill="none" stroke="#537f4e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M327 132c27-9 70 12 81 41 7 20-1 44-25 43-29-1-71-26-74-45-4-19 3-32 18-39" fill="#dfb76c"/>
+  <path d="m329 148 55 37m-60-17 39 27m-20-53 49 31" stroke="#b58a45" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="335" cy="283" rx="65" ry="40" fill="#ddcc9f"/>
+  <g fill="#f1e7c9">
+    <ellipse cx="300" cy="276" rx="10" ry="5" transform="rotate(-25 300 276)"/>
+    <ellipse cx="326" cy="264" rx="10" ry="5" transform="rotate(20 326 264)"/>
+    <ellipse cx="352" cy="279" rx="10" ry="5" transform="rotate(-20 352 279)"/>
+    <ellipse cx="321" cy="293" rx="10" ry="5" transform="rotate(25 321 293)"/>
+    <ellipse cx="367" cy="298" rx="10" ry="5" transform="rotate(-25 367 298)"/>
+  </g>
+  <circle cx="247" cy="262" r="18" fill="#d78060"/>
+  <circle cx="247" cy="262" r="11" fill="#edb28c"/>
+  <path d="M133 126v70m-15-70v38c0 17 30 17 30 0v-38m-15 70v114m377-184v184m0-184c-35 21-26 87 0 87" fill="none" stroke="#8fa499" stroke-width="10" stroke-linecap="round"/>
+  <text x="320" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#486a60">Ilustración de referencia</text>
+</svg>
