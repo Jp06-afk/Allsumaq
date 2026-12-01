@@ -2364,9 +2364,10 @@ img.registro-alimento-imagen {
   font-size: 30px;
 }
 .detalle-hero-imagen {
+  --detalle-alto-imagen: 365px;
   position: relative;
   width: 100%;
-  height: 365px;
+  height: var(--detalle-alto-imagen);
   min-width: 0;
   margin: 0;
   padding: 0;
@@ -2419,6 +2420,16 @@ img.registro-alimento-imagen {
   border-radius: 0;
   filter: drop-shadow(0 16px 13px rgba(0, 0, 0, 0.2));
 }
+.detalle-hero-imagen #detalle-imagen.detalle-plato-uniforme {
+  /* Ancho visible de referencia: 65% de altura y proporción aproximada 1.28. */
+  --plato-ancho-visible: min(100%, calc(var(--detalle-alto-imagen) * 0.832));
+  width: calc(var(--plato-ancho-visible) * var(--plato-ancho));
+  height: auto;
+  max-width: none;
+  left: calc(46% - var(--plato-ancho-visible) * var(--plato-centroX));
+  bottom: 37px;
+  transform: translateY(calc(100% * var(--plato-margenInferior)));
+}
 .detalle-hero-imagen.sin-recorte #detalle-imagen {
   left: 5%;
   width: 90%;
@@ -2429,11 +2440,14 @@ img.registro-alimento-imagen {
 }
 @media (max-width: 780px) {
   .detalle-hero-imagen {
-    height: 290px;
+    --detalle-alto-imagen: 290px;
   }
   .detalle-hero-imagen #detalle-imagen {
     width: 100%;
     left: 0;
+  }
+  .detalle-hero-imagen #detalle-imagen.detalle-plato-uniforme {
+    left: calc(50% - var(--plato-ancho-visible) * var(--plato-centroX));
   }
   .detalle-franja-local {
     right: 0;
